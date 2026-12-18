@@ -1,54 +1,46 @@
-<div align="center">
-  <h1> 30 Days Of Python: Day 19 - File Handling </h1>
-  <a class="header-badge" target="_blank" href="https://www.linkedin.com/in/asabeneh/">
-  <img src="https://img.shields.io/badge/style--5eba00.svg?label=LinkedIn&logo=linkedin&style=social">
-  </a>
-  <a class="header-badge" target="_blank" href="https://twitter.com/Asabeneh">
-  <img alt="Twitter Follow" src="https://img.shields.io/twitter/follow/asabeneh?style=social">
-  </a>
-<sub>Author:
-<a href="https://www.linkedin.com/in/asabeneh/" target="_blank">Asabeneh Yetayeh</a><br>
-<small>Second Edition: July, 2021</small>
-</sub>
-</div>
+# Day 19: File Handling
+
+*By [Asabeneh Yetayeh](https://github.com/Asabeneh/30-Days-Of-Python) · Second Edition: July, 2021*
 
 [<< Day 18](../day_18/18_regular_expressions.md) | [Day 20 >>](../day_20/20_python_package_manager.md)
 
-![30DaysOfPython](../images/30DaysOfPython_banner3@2x.png)
+## Contents
 
-- [📘 Day 19](#-day-19)
-  - [File Handling](#file-handling)
-    - [Opening Files for Reading](#opening-files-for-reading)
-    - [Opening Files for Writing and Updating](#opening-files-for-writing-and-updating)
-    - [Deleting Files](#deleting-files)
-  - [File Types](#file-types)
-    - [File with txt Extension](#file-with-txt-extension)
-    - [File with json Extension](#file-with-json-extension)
-    - [Changing JSON to Dictionary](#changing-json-to-dictionary)
-    - [Changing Dictionary to JSON](#changing-dictionary-to-json)
-    - [Saving as JSON File](#saving-as-json-file)
-    - [File with csv Extension](#file-with-csv-extension)
-    - [File with xlsx Extension](#file-with-xlsx-extension)
-    - [File with xml Extension](#file-with-xml-extension)
-  - [💻 Exercises: Day 19](#-exercises-day-19)
-    - [Exercises: Level 1](#exercises-level-1)
-    - [Exercises: Level 2](#exercises-level-2)
-    - [Exercises: Level 3](#exercises-level-3)
-
-# 📘 Day 19
+- [File Handling](#file-handling)
+  - [Opening Files for Reading](#opening-files-for-reading)
+  - [Opening Files for Writing and Updating](#opening-files-for-writing-and-updating)
+  - [Deleting Files](#deleting-files)
+- [File Types](#file-types)
+  - [File with txt Extension](#file-with-txt-extension)
+  - [File with json Extension](#file-with-json-extension)
+  - [Changing JSON to Dictionary](#changing-json-to-dictionary)
+  - [Changing Dictionary to JSON](#changing-dictionary-to-json)
+  - [Saving as JSON File](#saving-as-json-file)
+  - [File with csv Extension](#file-with-csv-extension)
+  - [File with xlsx Extension](#file-with-xlsx-extension)
+  - [File with xml Extension](#file-with-xml-extension)
+- [💻 Exercises: Day 19](#-exercises-day-19)
+  - [Exercises: Level 1](#exercises-level-1)
+  - [Exercises: Level 2](#exercises-level-2)
+  - [Exercises: Level 3](#exercises-level-3)
 
 ## File Handling
 
-So far we have seen different Python data types. We usually store our data in different file formats. In addition to handling files, we will also see different file formats(.txt, .json, .xml, .csv, .tsv, .excel) in this section. First, let us get familiar with handling files with common file format(.txt).
+So far we have seen different Python data types. We usually store our data in different
+file formats. In addition to handling files, we will also see different file
+formats(.txt, .json, .xml, .csv, .tsv, .excel) in this section. First, let us get
+familiar with handling files with common file format(.txt).
 
-File handling is an import part of programming which allows us to create, read, update and delete files. In Python to handle data we use _open()_ built-in function.
+File handling is an import part of programming which allows us to create, read, update
+and delete files. In Python to handle data we use _open()_ built-in function.
 
 ```py
 # Syntax
 open('filename', mode) # mode(r, a, w, x, t,b)  could be to read, write, update
 ```
 
-- "r" - Read - Default value. Opens a file for reading, it returns an error if the file does not exist
+- "r" - Read - Default value. Opens a file for reading, it returns an error if the file
+  does not exist
 - "a" - Append - Opens a file for appending, creates the file if it does not exist
 - "w" - Write - Opens a file for writing, creates the file if it does not exist
 - "x" - Create - Creates the specified file, returns an error if the file exists
@@ -57,16 +49,21 @@ open('filename', mode) # mode(r, a, w, x, t,b)  could be to read, write, update
 
 ### Opening Files for Reading
 
-The default mode of _open_ is reading, so we do not have to specify 'r' or 'rt'. I have created and saved a file named reading_file_example.txt in the files directory. Let us see how it is done:
+The default mode of _open_ is reading, so we do not have to specify 'r' or 'rt'. I have
+created and saved a file named reading_file_example.txt in the files directory. Let us
+see how it is done:
 
 ```py
 f = open('./files/reading_file_example.txt')
 print(f) # <_io.TextIOWrapper name='./files/reading_file_example.txt' mode='r' encoding='UTF-8'>
 ```
 
-As you can see in the example above, I printed the opened file and it gave  some information about it. Opened file has different reading methods: _read()_, _readline_, _readlines_. An opened file has to be closed with _close()_ method.
+As you can see in the example above, I printed the opened file and it gave some
+information about it. Opened file has different reading methods: _read()_, _readline_,
+_readlines_. An opened file has to be closed with _close()_ method.
 
-- _read()_: read the whole text as string. If we want to limit the number of characters we want to read, we can limit it by passing int value to the *read(number)* method.
+- _read()_: read the whole text as string. If we want to limit the number of characters
+  we want to read, we can limit it by passing int value to the *read(number)* method.
 
 ```py
 f = open('./files/reading_file_example.txt')
@@ -147,7 +144,9 @@ f.close()
 ['This is an example to show how to open a file and read.', 'This is the second line of the text.']
 ```
 
-After we open a file, we should close it. There is a high tendency of forgetting to close them. There is a new way of opening files using _with_ - closes the files by itself. Let us rewrite the the previous example with the _with_ method:
+After we open a file, we should close it. There is a high tendency of forgetting to
+close them. There is a new way of opening files using _with_ - closes the files by
+itself. Let us rewrite the the previous example with the _with_ method:
 
 ```py
 with open('./files/reading_file_example.txt') as f:
@@ -166,8 +165,10 @@ with open('./files/reading_file_example.txt') as f:
 
 To write to an existing file, we must add a mode as parameter to the _open()_ function:
 
-- "a" - append - will append to the end of the file, if the file does not exist it creates a new file.
-- "w" - write - will overwrite any existing content, if the file does not exist it creates.
+- "a" - append - will append to the end of the file, if the file does not exist it
+  creates a new file.
+- "w" - write - will overwrite any existing content, if the file does not exist it
+  creates.
 
 Let us append some text to the file we have been reading:
 
@@ -185,7 +186,8 @@ with open('./files/writing_file_example.txt','w') as f:
 
 ### Deleting Files
 
-We have seen in previous section, how to make and remove a directory using _os_ module. Again now, if we want to remove a file we use _os_ module.
+We have seen in previous section, how to make and remove a directory using _os_ module.
+Again now, if we want to remove a file we use _os_ module.
 
 ```py
 import os
@@ -193,7 +195,8 @@ os.remove('./files/example.txt')
 
 ```
 
-If the file does not exist, the remove method will raise an error, so it is good to use a condition like this:
+If the file does not exist, the remove method will raise an error, so it is good to use
+a condition like this:
 
 ```py
 import os
@@ -207,11 +210,13 @@ else:
 
 ### File with txt Extension
 
-File with _txt_ extension is a very common form of data and we have covered it in the previous section. Let us move to the JSON file
+File with _txt_ extension is a very common form of data and we have covered it in the
+previous section. Let us move to the JSON file
 
 ### File with json Extension
 
-JSON stands for JavaScript Object Notation. Actually, it is a stringified JavaScript object or Python dictionary.
+JSON stands for JavaScript Object Notation. Actually, it is a stringified JavaScript
+object or Python dictionary.
 
 _Example:_
 
@@ -237,7 +242,8 @@ person_json = '''{
 
 ### Changing JSON to Dictionary
 
-To change a JSON to a dictionary, first we import the json module and then we use _loads_ method.
+To change a JSON to a dictionary, first we import the json module and then we use
+_loads_ method.
 
 ```py
 import json
@@ -300,7 +306,9 @@ print(person_json)
 
 ### Saving as JSON File
 
-We can also save our data as a json file. Let us save it as a json file using the following steps. For writing a json file, we use the json.dump() method, it can take dictionary, output file, ensure_ascii and indent.
+We can also save our data as a json file. Let us save it as a json file using the
+following steps. For writing a json file, we use the json.dump() method, it can take
+dictionary, output file, ensure_ascii and indent.
 
 ```py
 import json
@@ -315,11 +323,14 @@ with open('./files/json_example.json', 'w', encoding='utf-8') as f:
     json.dump(person, f, ensure_ascii=False, indent=4)
 ```
 
-In the code above, we use encoding and indentation. Indentation makes the json file easy to read.
+In the code above, we use encoding and indentation. Indentation makes the json file easy
+to read.
 
 ### File with csv Extension
 
-CSV stands for comma separated values. CSV is a simple file format used to store tabular data, such as a spreadsheet or database. CSV is a very common data format in data science.
+CSV stands for comma separated values. CSV is a simple file format used to store tabular
+data, such as a spreadsheet or database. CSV is a very common data format in data
+science.
 
 **Example:**
 
@@ -356,7 +367,8 @@ Number of lines:  2
 
 ### File with xlsx Extension
 
-To read excel files we need to install _xlrd_ package. We will cover this after we cover package installing using pip.
+To read excel files we need to install _xlrd_ package. We will cover this after we cover
+package installing using pip.
 
 ```py
 import xlrd
@@ -367,7 +379,9 @@ print(excel_book.sheet_names)
 
 ### File with xml Extension
 
-XML is another structured data format which looks like HTML. In XML the tags are not predefined. The first line is an XML declaration. The person tag is the root of the XML. The person has a gender attribute.
+XML is another structured data format which looks like HTML. In XML the tags are not
+predefined. The first line is an XML declaration. The person tag is the root of the XML.
+The person has a gender attribute.
 **Example:XML**
 
 ```xml
@@ -384,7 +398,8 @@ XML is another structured data format which looks like HTML. In XML the tags are
 </person>
 ```
 
-For more information on how to read an XML file check the [documentation](https://docs.python.org/2/library/xml.etree.elementtree.html)
+For more information on how to read an XML file check the
+[documentation](https://docs.python.org/2/library/xml.etree.elementtree.html)
 
 ```py
 import xml.etree.ElementTree as ET
@@ -406,18 +421,21 @@ field: city
 field: skills
 ```
 
-🌕 You are making a big progress. Maintain your momentum, keep the good work. Now do some exercises for your brain and muscles.
+🌕 You are making a big progress. Maintain your momentum, keep the good work. Now do some
+exercises for your brain and muscles.
 
 ## 💻 Exercises: Day 19
 
 ### Exercises: Level 1
 
-1. Write a function which count number of lines and number of words in a text. All the files are in the data the folder:
+1. Write a function which count number of lines and number of words in a text. All the
+   files are in the data the folder:
    1) Read obama_speech.txt file and count number of lines and words
    2) Read michelle_obama_speech.txt file and count number of lines and words
    3) Read donald_speech.txt file and count number of lines and words
    4) Read melina_trump_speech.txt file and count number of lines and words
-2. Read the countries_data.json data file in data directory, create a function that finds the ten most spoken languages
+2. Read the countries_data.json data file in data directory, create a function that
+   finds the ten most spoken languages
 
    ```py
    # Your output should look like this
@@ -441,7 +459,8 @@ field: skills
    (25, 'Arabic')]
    ```
 
-3. Read the countries_data.json data file in data directory, create a function that creates a list of the ten most populated countries
+3. Read the countries_data.json data file in data directory, create a function that
+   creates a list of the ten most populated countries
 
    ```py
    # Your output should look like this
@@ -473,7 +492,10 @@ field: skills
 ### Exercises: Level 2
 
 1. Extract all incoming email addresses as a list from the email_exchange_big.txt file.
-2. Find the most common words in the English language. Call the name of your function find_most_common_words, it will take two parameters - a string or a file and a positive integer, indicating the number of words. Your function will return an array of tuples in descending order. Check the output
+2. Find the most common words in the English language. Call the name of your function
+   find_most_common_words, it will take two parameters - a string or a file and a
+   positive integer, indicating the number of words. Your function will return an array
+   of tuples in descending order. Check the output
 
 ```py
     # Your output should look like this
@@ -500,13 +522,29 @@ field: skills
 ```
 
 3. Use the function, find_most_frequent_words to find:
-   1) The ten most frequent words used in [Obama's speech](https://github.com/Asabeneh/30-Days-Of-Python/blob/master/data/obama_speech.txt)
-   2) The ten most frequent words used in [Michelle's speech](https://github.com/Asabeneh/30-Days-Of-Python/blob/master/data/michelle_obama_speech.txt)
-   3) The ten most frequent words used in [Trump's speech](https://github.com/Asabeneh/30-Days-Of-Python/blob/master/data/donald_speech.txt)
-   4) The ten most frequent words used in [Melina's speech](https://github.com/Asabeneh/30-Days-Of-Python/blob/master/data/melina_trump_speech.txt)
-4. Write a python application that checks similarity between two texts. It takes a file or a string as a parameter and it will evaluate the similarity of the two texts. For instance check the similarity between the transcripts of [Michelle's](https://github.com/Asabeneh/30-Days-Of-Python/blob/master/data/michelle_obama_speech.txt) and [Melina's](https://github.com/Asabeneh/30-Days-Of-Python/blob/master/data/melina_trump_speech.txt) speech. You may need a couple of functions, function to clean the text(clean_text), function to remove support words(remove_support_words) and finally to check the similarity(check_text_similarity). List of [stop words](https://github.com/Asabeneh/30-Days-Of-Python/blob/master/data/stop_words.py) are in the data directory
+   1) The ten most frequent words used in [Obama's
+      speech](https://github.com/Asabeneh/30-Days-Of-Python/blob/master/data/obama_speech.txt)
+   2) The ten most frequent words used in [Michelle's
+      speech](https://github.com/Asabeneh/30-Days-Of-Python/blob/master/data/michelle_obama_speech.txt)
+   3) The ten most frequent words used in [Trump's
+      speech](https://github.com/Asabeneh/30-Days-Of-Python/blob/master/data/donald_speech.txt)
+   4) The ten most frequent words used in [Melina's
+      speech](https://github.com/Asabeneh/30-Days-Of-Python/blob/master/data/melina_trump_speech.txt)
+4. Write a python application that checks similarity between two texts. It takes a file
+   or a string as a parameter and it will evaluate the similarity of the two texts. For
+   instance check the similarity between the transcripts of
+   [Michelle's](https://github.com/Asabeneh/30-Days-Of-Python/blob/master/data/michelle_obama_speech.txt)
+   and
+   [Melina's](https://github.com/Asabeneh/30-Days-Of-Python/blob/master/data/melina_trump_speech.txt)
+   speech. You may need a couple of functions, function to clean the text(clean_text),
+   function to remove support words(remove_support_words) and finally to check the
+   similarity(check_text_similarity). List of [stop
+   words](https://github.com/Asabeneh/30-Days-Of-Python/blob/master/data/stop_words.py)
+   are in the data directory
 5. Find the 10 most repeated words in the romeo_and_juliet.txt
-6. Read the [hacker news csv](https://github.com/Asabeneh/30-Days-Of-Python/blob/master/data/hacker_news.csv) file and find out:
+6. Read the [hacker news
+   csv](https://github.com/Asabeneh/30-Days-Of-Python/blob/master/data/hacker_news.csv)
+   file and find out:
    1) Count the number of lines containing python or Python
    2) Count the number lines containing JavaScript, javascript or Javascript
    3) Count the number lines containing Java and not JavaScript

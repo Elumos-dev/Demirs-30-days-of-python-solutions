@@ -1,51 +1,38 @@
-<div align="center">
-  <h1> 30 Days Of Python: Day 18 - Regular Expressions </h1>
-  <a class="header-badge" target="_blank" href="https://www.linkedin.com/in/asabeneh/">
-  <img src="https://img.shields.io/badge/style--5eba00.svg?label=LinkedIn&logo=linkedin&style=social">
-  </a>
-  <a class="header-badge" target="_blank" href="https://twitter.com/Asabeneh">
-  <img alt="Twitter Follow" src="https://img.shields.io/twitter/follow/asabeneh?style=social">
-  </a>
+# Day 18: Regular Expressions
 
-  <sub>Author:
-  <a href="https://www.linkedin.com/in/asabeneh/" target="_blank">Asabeneh Yetayeh</a><br>
-  <small> First Edition: Nov 22 - Dec 22, 2019</small>
-  </sub>
-</div>
-
+*By [Asabeneh Yetayeh](https://github.com/Asabeneh/30-Days-Of-Python) · Second Edition: July, 2021*
 
 [<< Day 17](../day_17/17_exception_handling.md) | [Day 19>>](../day_19/19_file_handling.md)
 
-![30DaysOfPython](../images/30DaysOfPython_banner3@2x.png)
+## Contents
 
-- [📘 Day 18](#-day-18)
-  - [Regular Expressions](#regular-expressions)
-    - [The *re* Module](#the-re-module)
-    - [Methods in *re* Module](#methods-in-re-module)
-      - [Match](#match)
-      - [Search](#search)
-      - [Searching for All Matches Using *findall*](#searching-for-all-matches-using-findall)
-      - [Replacing a Substring](#replacing-a-substring)
-  - [Splitting Text Using RegEx Split](#splitting-text-using-regex-split)
-  - [Writing RegEx Patterns](#writing-regex-patterns)
-    - [Square Bracket](#square-bracket)
-    - [Escape character(\\) in RegEx](#escape-character-in-regex)
-    - [One or more times(+)](#one-or-more-times)
-    - [Period(.)](#period)
-    - [Zero or more times(\*)](#zero-or-more-times)
-    - [Zero or one time(?)](#zero-or-one-time)
-    - [Quantifier in RegEx](#quantifier-in-regex)
-    - [Cart ^](#cart-)
-  - [💻 Exercises: Day 18](#-exercises-day-18)
-    - [Exercises: Level 1](#exercises-level-1)
-    - [Exercises: Level 2](#exercises-level-2)
-    - [Exercises: Level 3](#exercises-level-3)
-
-# 📘 Day 18
+- [Regular Expressions](#regular-expressions)
+  - [The *re* Module](#the-re-module)
+  - [Methods in *re* Module](#methods-in-re-module)
+    - [Match](#match)
+    - [Search](#search)
+    - [Searching for All Matches Using *findall*](#searching-for-all-matches-using-findall)
+    - [Replacing a Substring](#replacing-a-substring)
+- [Splitting Text Using RegEx Split](#splitting-text-using-regex-split)
+- [Writing RegEx Patterns](#writing-regex-patterns)
+  - [Square Bracket](#square-bracket)
+  - [Escape character(\\) in RegEx](#escape-character-in-regex)
+  - [One or more times(+)](#one-or-more-times)
+  - [Period(.)](#period)
+  - [Zero or more times(\*)](#zero-or-more-times)
+  - [Zero or one time(?)](#zero-or-one-time)
+  - [Quantifier in RegEx](#quantifier-in-regex)
+  - [Cart ^](#cart-)
+- [💻 Exercises: Day 18](#-exercises-day-18)
+  - [Exercises: Level 1](#exercises-level-1)
+  - [Exercises: Level 2](#exercises-level-2)
+  - [Exercises: Level 3](#exercises-level-3)
 
 ## Regular Expressions
 
-A regular expression or RegEx is a special text string that helps to find patterns in data. A RegEx can be used to check if some pattern exists in a different data type. To use RegEx in python first we should import the RegEx module which is called *re*.
+A regular expression or RegEx is a special text string that helps to find patterns in
+data. A RegEx can be used to check if some pattern exists in a different data type. To
+use RegEx in python first we should import the RegEx module which is called *re*.
 
 ### The *re* Module
 
@@ -57,10 +44,13 @@ import re
 
 ### Methods in *re* Module
 
-To find a pattern we use different set of *re* character sets that allows to search for a match in a string.
+To find a pattern we use different set of *re* character sets that allows to search for
+a match in a string.
 
-- *re.match()*: searches only in the beginning of the first line of the string and returns matched objects if  found, else returns None.
-- *re.search*: Returns a match object if there is one anywhere in the string, including multiline strings.
+- *re.match()*: searches only in the beginning of the first line of the string and
+  returns matched objects if found, else returns None.
+- *re.search*: Returns a match object if there is one anywhere in the string, including
+  multiline strings.
 - *re.findall*: Returns a list containing all matches
 - *re.split*: Takes a string, splits it at the match points, returns a list
 - *re.sub*:  Replaces one or many matches within a string
@@ -90,7 +80,9 @@ substring = txt[start:end]
 print(substring)       # I love to teach
 ```
 
-As you can see from the example above, the pattern we are looking for (or the substring we are looking for) is *I love to teach*. The match function returns an object **only** if the text starts with the pattern.
+As you can see from the example above, the pattern we are looking for (or the substring
+we are looking for) is *I love to teach*. The match function returns an object **only**
+if the text starts with the pattern.
 
 ```py
 import re
@@ -100,7 +92,8 @@ match = re.match('I like to teach', txt, re.I)
 print(match)  # None
 ```
 
-The string does not string with *I like to teach*, therefore there was no match and the match method returned None.
+The string does not string with *I like to teach*, therefore there was no match and the
+match method returned None.
 
 #### Search
 
@@ -129,7 +122,10 @@ substring = txt[start:end]
 print(substring)       # first
 ```
 
-As you can see, search is much better than match because it can look for the pattern throughout the text. Search returns a match object with a first match that was found, otherwise it returns *None*. A much better *re* function is *findall*. This function checks for the pattern through the whole string and returns all the matches as a list.
+As you can see, search is much better than match because it can look for the pattern
+throughout the text. Search returns a match object with a first match that was found,
+otherwise it returns *None*. A much better *re* function is *findall*. This function
+checks for the pattern through the whole string and returns all the matches as a list.
 
 #### Searching for All Matches Using *findall*
 
@@ -144,7 +140,8 @@ matches = re.findall('language', txt, re.I)
 print(matches)  # ['language', 'language']
 ```
 
-As you can see, the word *language* was found two times in the string. Let us practice some more.
+As you can see, the word *language* was found two times in the string. Let us practice
+some more.
 Now we will look for both Python and python words in the string:
 
 ```py
@@ -157,7 +154,9 @@ print(matches)  # ['Python', 'python']
 
 ```
 
-Since we are using *re.I* both lowercase and uppercase letters are included. If we do not have the re.I flag, then we will have to write our pattern differently. Let us check it out:
+Since we are using *re.I* both lowercase and uppercase letters are included. If we do
+not have the re.I flag, then we will have to write our pattern differently. Let us check
+it out:
 
 ```py
 txt = '''Python is the most beautiful language that a human being has ever created.
@@ -185,7 +184,8 @@ match_replaced = re.sub('[Pp]ython', 'JavaScript', txt, re.I)
 print(match_replaced)  # JavaScript is the most beautiful language that a human being has ever created.I recommend python for a first programming language
 ```
 
-Let us add one more example. The following string is really hard to read unless we remove the % symbol. Replacing the % with an empty string will clean the text.
+Let us add one more example. The following string is really hard to read unless we
+remove the % symbol. Replacing the % with an empty string will clean the text.
 
 ```py
 
@@ -220,8 +220,10 @@ print(re.split('\n', txt)) # splitting using \n - end of line symbol
 
 ## Writing RegEx Patterns
 
-To declare a string variable we use a single or double quote. To declare RegEx variable *r''*.
-The following pattern only identifies apple with lowercase, to make it case insensitive either we should rewrite our pattern or we should add a flag.
+To declare a string variable we use a single or double quote. To declare RegEx variable
+*r''*.
+The following pattern only identifies apple with lowercase, to make it case insensitive
+either we should rewrite our pattern or we should add a flag.
 
 ```py
 import re
@@ -294,7 +296,8 @@ matches = re.findall(regex_pattern, txt)
 print(matches)  # ['Apple', 'banana', 'apple', 'banana']
 ```
 
-Using the square bracket and or operator , we manage to extract Apple, apple, Banana and banana.
+Using the square bracket and or operator , we manage to extract Apple, apple, Banana and
+banana.
 
 ### Escape character(\\) in RegEx
 
@@ -352,7 +355,8 @@ print(matches)  # ['e-mail', 'email', 'Email', 'E-mail']
 
 ### Quantifier in RegEx
 
-We can specify the length of the substring we are looking for in a text, using a curly bracket. Let us imagine, we are interested in a substring with a length of 4 characters:
+We can specify the length of the substring we are looking for in a text, using a curly
+bracket. Let us imagine, we are interested in a substring with a length of 4 characters:
 
 ```py
 txt = 'This regular expression example was made on December 6,  2019 and revised on July 8, 2021'
@@ -423,7 +427,10 @@ print(matches)  # ['6,', '2019', '8', '2021']
     ]
 ```
 
-2. The position of some particles on the horizontal x-axis are -12, -4, -3 and -1 in the negative direction, 0 at origin, 4 and 8 in the positive direction. Extract these numbers from this whole text and find the distance between the two furthest particles.
+2. The position of some particles on the horizontal x-axis are -12, -4, -3 and -1 in the
+   negative direction, 0 at origin, 4 and 8 in the positive direction. Extract these
+   numbers from this whole text and find the distance between the two furthest
+   particles.
 
 ```py
 points = ['-12', '-4', '-3', '-1', '0', '4', '8']
@@ -444,7 +451,8 @@ distance = 8 -(-12) # 20
 
 ### Exercises: Level 3
 
-1. Clean the following text. After cleaning, count three most frequent words in the string.
+1. Clean the following text. After cleaning, count three most frequent words in the
+   string.
 
     ```py
     sentence = '''%I $am@% a %tea@cher%, &and& I lo%#ve %tea@ching%;. There $is nothing; &as& mo@re rewarding as educa@ting &and& @emp%o@wering peo@ple. ;I found tea@ching m%o@re interesting tha@n any other %jo@bs. %Do@es thi%s mo@tivate yo@u to be a tea@cher!?'''

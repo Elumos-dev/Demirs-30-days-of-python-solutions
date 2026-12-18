@@ -1,36 +1,22 @@
-<div align="center">
-  <h1> 30 Days Of Python: Day 13 - List Comprehension</h1>
-  <a class="header-badge" target="_blank" href="https://www.linkedin.com/in/asabeneh/">
-  <img src="https://img.shields.io/badge/style--5eba00.svg?label=LinkedIn&logo=linkedin&style=social">
-  </a>
-  <a class="header-badge" target="_blank" href="https://twitter.com/Asabeneh">
-  <img alt="Twitter Follow" src="https://img.shields.io/twitter/follow/asabeneh?style=social">
-  </a>
+# Day 13: List Comprehension
 
-<sub>Author:
-<a href="https://www.linkedin.com/in/asabeneh/" target="_blank">Asabeneh Yetayeh</a><br>
-<small> Second Edition: July, 2021</small>
-</sub>
-
-
-</div>
+*By [Asabeneh Yetayeh](https://github.com/Asabeneh/30-Days-Of-Python) · Second Edition: July, 2021*
 
 [<< Day 12](../day_12/12_modules.md) | [Day 14>>](../day_14/14_higher_order_functions.md)
 
-![30DaysOfPython](../images/30DaysOfPython_banner3@2x.png)
+## Contents
 
-- [📘 Day 13](#-day-13)
-  - [List Comprehension](#list-comprehension)
-  - [Lambda Function](#lambda-function)
-    - [Creating a Lambda Function](#creating-a-lambda-function)
-    - [Lambda Function Inside Another Function](#lambda-function-inside-another-function)
-  - [💻 Exercises: Day 13](#-exercises-day-13)
-
-# 📘 Day 13
+- [List Comprehension](#list-comprehension)
+- [Lambda Function](#lambda-function)
+  - [Creating a Lambda Function](#creating-a-lambda-function)
+  - [Lambda Function Inside Another Function](#lambda-function-inside-another-function)
+- [💻 Exercises: Day 13](#-exercises-day-13)
 
 ## List Comprehension
 
-List comprehension in Python is a compact way of creating a list from a sequence. It is a short way to create a new list. List comprehension is considerably faster than processing a list using the _for_ loop.
+List comprehension in Python is a compact way of creating a list from a sequence. It is
+a short way to create a new list. List comprehension is considerably faster than
+processing a list using the _for_ loop.
 
 ```py
 # syntax
@@ -39,7 +25,8 @@ List comprehension in Python is a compact way of creating a list from a sequence
 
 **Example:1**
 
-For instance if you want to change a string to a list of characters. You can use a couple of methods. Let's see some of them:
+For instance if you want to change a string to a list of characters. You can use a
+couple of methods. Let's see some of them:
 
 ```py
 # One way
@@ -78,7 +65,6 @@ print(numbers)                             # [(0, 0), (1, 1), (2, 4), (3, 9), (4
 
 List comprehension can be combined with if expression
 
-
 ```py
 # Generating even numbers
 even_numbers = [i for i in range(21) if i % 2 == 0]  # to generate even numbers list in range 0 to 21
@@ -100,11 +86,16 @@ print(flattened_list)    # [1, 2, 3, 4, 5, 6, 7, 8, 9]
 
 ## Lambda Function
 
-Lambda function is a small anonymous function without a name. It can take any number of arguments, but can only have one expression. Lambda function is similar to anonymous functions in JavaScript. We need it when we want to write an anonymous function inside another function.
+Lambda function is a small anonymous function without a name. It can take any number of
+arguments, but can only have one expression. Lambda function is similar to anonymous
+functions in JavaScript. We need it when we want to write an anonymous function inside
+another function.
 
 ### Creating a Lambda Function
 
-To create a lambda function we use _lambda_ keyword followed by a parameter(s), followed by an expression. See the syntax and the example below. Lambda function does not use return but it explicitly returns the expression.
+To create a lambda function we use _lambda_ keyword followed by a parameter(s), followed
+by an expression. See the syntax and the example below. Lambda function does not use
+return but it explicitly returns the expression.
 
 ```py
 # syntax
@@ -151,14 +142,18 @@ two_power_of_five = power(2)(5)
 print(two_power_of_five)  # 32
 ```
 
-🌕 Keep up the good work. Keep the momentum going, the sky is the limit! You have just completed day 13 challenges and you are 13 steps a head in to your way to greatness. Now do some exercises for your brain and muscles.
+🌕 Keep up the good work. Keep the momentum going, the sky is the limit! You have just
+completed day 13 challenges and you are 13 steps a head in to your way to greatness. Now
+do some exercises for your brain and muscles.
 
 ## 💻 Exercises: Day 13
 
 1. Filter only negative and zero in the list using list comprehension
+
    ```py
    numbers = [-4, -3, -2, -1, 0, 2, 4, 6]
    ```
+
 2. Flatten the following list of lists of lists to a one dimensional list :
 
    ```py
@@ -169,6 +164,7 @@ print(two_power_of_five)  # 32
    ```
 
 3. Using list comprehension create the following list of tuples:
+
    ```py
    [(0, 1, 0, 0, 0, 0, 0),
    (1, 1, 1, 1, 1, 1, 1),
@@ -182,13 +178,17 @@ print(two_power_of_five)  # 32
    (9, 1, 9, 81, 729, 6561, 59049),
    (10, 1, 10, 100, 1000, 10000, 100000)]
    ```
+
 4. Flatten the following list to a new list:
+
    ```py
    countries = [[('Finland', 'Helsinki')], [('Sweden', 'Stockholm')], [('Norway', 'Oslo')]]
    output:
    [['FINLAND','FIN', 'HELSINKI'], ['SWEDEN', 'SWE', 'STOCKHOLM'], ['NORWAY', 'NOR', 'OSLO']]
    ```
+
 5. Change the following list to a list of dictionaries:
+
    ```py
    countries = [[('Finland', 'Helsinki')], [('Sweden', 'Stockholm')], [('Norway', 'Oslo')]]
    output:
@@ -196,12 +196,15 @@ print(two_power_of_five)  # 32
    {'country': 'SWEDEN', 'city': 'STOCKHOLM'},
    {'country': 'NORWAY', 'city': 'OSLO'}]
    ```
+
 6. Change the following list of lists to a list of concatenated strings:
+
    ```py
    names = [[('Asabeneh', 'Yetayeh')], [('David', 'Smith')], [('Donald', 'Trump')], [('Bill', 'Gates')]]
    output
    ['Asabeneh Yetaeyeh', 'David Smith', 'Donald Trump', 'Bill Gates']
    ```
+
 7. Write a lambda function which can solve a slope or y-intercept of linear functions.
 
 🎉 CONGRATULATIONS ! 🎉

@@ -1,58 +1,67 @@
-<div align="center">
-  <h1> 30 Days Of Python: Day 24 - Statistics</h1>
-  <a class="header-badge" target="_blank" href="https://www.linkedin.com/in/asabeneh/">
-  <img src="https://img.shields.io/badge/style--5eba00.svg?label=LinkedIn&logo=linkedin&style=social">
-  </a>
-  <a class="header-badge" target="_blank" href="https://twitter.com/Asabeneh">
-  <img alt="Twitter Follow" src="https://img.shields.io/twitter/follow/asabeneh?style=social">
-  </a>
+# Day 24: Statistics
 
-<sub>Author:
-<a href="https://www.linkedin.com/in/asabeneh/" target="_blank">Asabeneh Yetayeh</a><br>
-<small>Second Edition: July, 2021</small>
-</sub>
-</div>
+*By [Asabeneh Yetayeh](https://github.com/Asabeneh/30-Days-Of-Python) · Second Edition: July, 2021*
 
 [<< Day 23](../day_23/23_virtual_environment.md) | [Day 25 >>](../day_25/25_pandas.md)
 
-![30DaysOfPython](../images/30DaysOfPython_banner3@2x.png)
+## Contents
 
-- [📘 Day 24](#-day-24)
   - [Python for Statistical Analysis](#python-for-statistical-analysis)
   - [Statistics](#statistics)
   - [Data](#data)
   - [Statistics Module](#statistics-module)
 - [NumPy](#numpy)
 
-# 📘 Day 24
-
 ## Python for Statistical Analysis
 
 ## Statistics
 
-Statistics is the discipline that studies the _collection_, _organization_, _displaying_, _analysing_, _interpretation_ and _presentation_ of data.
-Statistics is a branch of Mathematics that is recommended to be a prerequisite for data science and machine learning. Statistics is a very broad field but we will focus in this section only on the most relevant part.
-After completing this challenge, you may go onto the web development, data analysis, machine learning and data science path. Whatever path you may follow, at some point in your career you will get data which you may work on. Having some statistical knowledge will help you to make decisions based on data, _data tells as they say_.
+Statistics is the discipline that studies the _collection_, _organization_,
+_displaying_, _analysing_, _interpretation_ and _presentation_ of data.
+Statistics is a branch of Mathematics that is recommended to be a prerequisite for data
+science and machine learning. Statistics is a very broad field but we will focus in this
+section only on the most relevant part.
+After completing this challenge, you may go onto the web development, data analysis,
+machine learning and data science path. Whatever path you may follow, at some point in
+your career you will get data which you may work on. Having some statistical knowledge
+will help you to make decisions based on data, _data tells as they say_.
 
 ## Data
 
-What is data? Data is any set of characters that is gathered and translated for some purpose, usually analysis. It can be any character, including text and numbers, pictures, sound, or video. If data is not put in a context, it doesn't make any sense to a human or computer. To make sense from data we need to work on the data using different tools.
+What is data? Data is any set of characters that is gathered and translated for some
+purpose, usually analysis. It can be any character, including text and numbers,
+pictures, sound, or video. If data is not put in a context, it doesn't make any sense to
+a human or computer. To make sense from data we need to work on the data using different
+tools.
 
-The work flow of data analysis, data science or machine learning starts from data. Data can be provided from some data source or it can be created. There are structured and unstructured data.
+The work flow of data analysis, data science or machine learning starts from data. Data
+can be provided from some data source or it can be created. There are structured and
+unstructured data.
 
-Data can be found in small or big format. Most of the data types we will get have been covered in the file handling section.
+Data can be found in small or big format. Most of the data types we will get have been
+covered in the file handling section.
 
 ## Statistics Module
 
-The Python _statistics_ module provides functions for calculating mathematical statistics of numerical data. The module is not intended to be a competitor to third-party libraries such as NumPy, SciPy, or proprietary full-featured statistics packages aimed at professional statisticians such as Minitab, SAS and Matlab. It is aimed at the level of graphing and scientific calculators.
+The Python _statistics_ module provides functions for calculating mathematical
+statistics of numerical data. The module is not intended to be a competitor to
+third-party libraries such as NumPy, SciPy, or proprietary full-featured statistics
+packages aimed at professional statisticians such as Minitab, SAS and Matlab. It is
+aimed at the level of graphing and scientific calculators.
 
 # NumPy
 
-In the first section we defined Python as a great general-purpose programming language on its own, but with the help of other popular libraries as(numpy, scipy, matplotlib, pandas etc) it becomes a powerful environment for scientific computing.
+In the first section we defined Python as a great general-purpose programming language
+on its own, but with the help of other popular libraries as(numpy, scipy, matplotlib,
+pandas etc) it becomes a powerful environment for scientific computing.
 
-NumPy is the core library for scientific computing in Python. It provides a high-performance multidimensional array object, and tools for working with arrays.
+NumPy is the core library for scientific computing in Python. It provides a
+high-performance multidimensional array object, and tools for working with arrays.
 
-So far, we have been using vscode but from now on I would recommend using Jupyter Notebook. To access jupyter notebook let's install [anaconda](https://www.anaconda.com/). If you are using anaconda most of the common packages are included and you don't have install packages if you installed anaconda.
+So far, we have been using vscode but from now on I would recommend using Jupyter
+Notebook. To access jupyter notebook let's install
+[anaconda](https://www.anaconda.com/). If you are using anaconda most of the common
+packages are included and you don't have install packages if you installed anaconda.
 
 ```sh
 asabeneh@Asabeneh:~/Desktop/30DaysOfPython$ pip install numpy
@@ -60,7 +69,8 @@ asabeneh@Asabeneh:~/Desktop/30DaysOfPython$ pip install numpy
 
 ## Importing NumPy
 
-Jupyter notebook is available if your are in favor of [jupyter notebook](https://github.com/Asabeneh/data-science-for-everyone/blob/master/numpy/numpy.ipynb)
+Jupyter notebook is available if your are in favor of [jupyter
+notebook](https://github.com/Asabeneh/data-science-for-everyone/blob/master/numpy/numpy.ipynb)
 
 ```py
     # How to import numpy
@@ -166,7 +176,9 @@ print('numpy_array_from_tuple: ', numpy_array_from_tuple) # numpy_array_from_tup
 
 ### Shape of numpy array
 
-The shape method provide the shape of the array as a tuple. The first is the row and the second is the column. If the array is just one dimensional it returns the size of the array.
+The shape method provide the shape of the array as a tuple. The first is the row and the
+second is the column. If the array is just one dimensional it returns the size of the
+array.
 
 ```py
     nums = np.array([1, 2, 3, 4, 5])
@@ -237,7 +249,9 @@ print('The size:', two_dimensional_list.size)  # 3
 
 ## Mathematical Operation using numpy
 
-NumPy array is not like exactly like python list. To do mathematical operation in Python list we have to loop through the items but numpy can allow to do any mathematical operation without looping.
+NumPy array is not like exactly like python list. To do mathematical operation in Python
+list we have to loop through the items but numpy can allow to do any mathematical
+operation without looping.
 Mathematical Operation:
 
 - Addition (+)
@@ -765,7 +779,9 @@ matrix([[1., 1., 1., 1.],
 
 #### What is Arrange?
 
-Sometimes, you want to create values that are evenly spaced within a defined interval. For instance, you want to create values from 1 to 10; you can use numpy.arange() function
+Sometimes, you want to create values that are evenly spaced within a defined interval.
+For instance, you want to create values from 1 to 10; you can use numpy.arange()
+function
 
 ```py
 # creating list using range(starting, stop, step)
@@ -923,7 +939,8 @@ print('Third column: ', np_list[:,2])
 
 ### NumPy Statistical Functions with Example
 
-NumPy has quite useful statistical functions for finding minimum, maximum, mean, median, percentile,standard deviation and variance, etc from the given elements in the array.
+NumPy has quite useful statistical functions for finding minimum, maximum, mean, median,
+percentile,standard deviation and variance, etc from the given elements in the array.
 The functions are explained as follows −
 Statistical function
 Numpy is equipped with the robust statistical function as listed below
@@ -1185,7 +1202,8 @@ np_arr + 2
 
 array([ 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12])
 
-We use linear equation for quantities which have linear relationship. Let's see the example below:
+We use linear equation for quantities which have linear relationship. Let's see the
+example below:
 
 ```python
 temp = np.array([1,2,3,4,5])
@@ -1206,7 +1224,9 @@ plt.show()
 
 ![png](../test_files/test_141_0.png)
 
-To draw the Gaussian normal distribution using numpy. As you can see below, the numpy can generate random numbers. To create random sample, we need the mean(mu), sigma(standard deviation), number of data points.
+To draw the Gaussian normal distribution using numpy. As you can see below, the numpy
+can generate random numbers. To create random sample, we need the mean(mu),
+sigma(standard deviation), number of data points.
 
 ```python
 mu = 28
@@ -1226,10 +1246,11 @@ plt.show()
 To summarize, the main differences with python lists are:
 
 1. Arrays support vectorized operations, while lists don’t.
-1. Once an array is created, you cannot change its size. You will have to create a new array or overwrite the existing one.
-1. Every array has one and only one dtype. All items in it should be of that dtype.
-1. An equivalent numpy array occupies much less space than a python list of lists.
-1. numpy arrays support boolean indexing.
+2. Once an array is created, you cannot change its size. You will have to create a new
+   array or overwrite the existing one.
+3. Every array has one and only one dtype. All items in it should be of that dtype.
+4. An equivalent numpy array occupies much less space than a python list of lists.
+5. numpy arrays support boolean indexing.
 
 ## 💻 Exercises: Day 24
 

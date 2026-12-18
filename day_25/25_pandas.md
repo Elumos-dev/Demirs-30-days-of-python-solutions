@@ -1,53 +1,40 @@
-<div align="center">
-  <h1> 30 Days Of Python: Day 25 - Pandas </h1>
-  <a class="header-badge" target="_blank" href="https://www.linkedin.com/in/asabeneh/">
-  <img src="https://img.shields.io/badge/style--5eba00.svg?label=LinkedIn&logo=linkedin&style=social">
-  </a>
-  <a class="header-badge" target="_blank" href="https://twitter.com/Asabeneh">
-  <img alt="Twitter Follow" src="https://img.shields.io/twitter/follow/asabeneh?style=social">
-  </a>
+# Day 25: Pandas
 
-  <sub>Author:
-  <a href="https://www.linkedin.com/in/asabeneh/" target="_blank">Asabeneh Yetayeh</a><br>
-  <small>Second Edition: July, 2021</small>
-  </sub>
-
-</div>
+*By [Asabeneh Yetayeh](https://github.com/Asabeneh/30-Days-Of-Python) · Second Edition: July, 2021*
 
 [<< Day 24](../day_24/24_statistics.md) | [Day 26 >>](../day_26/26_python_web.md)
 
-![30DaysOfPython](../images/30DaysOfPython_banner3@2x.png)
+## Contents
 
-- [📘 Day 25](#-day-25)
-  - [Pandas](#pandas)
-    - [Installing Pandas](#installing-pandas)
-    - [Importing Pandas](#importing-pandas)
-    - [Creating Pandas Series with Default Index](#creating-pandas-series-with-default-index)
-    - [Creating  Pandas Series with custom index](#creating--pandas-series-with-custom-index)
-    - [Creating Pandas Series from a Dictionary](#creating-pandas-series-from-a-dictionary)
-    - [Creating a Constant Pandas Series](#creating-a-constant-pandas-series)
-    - [Creating a  Pandas Series Using Linspace](#creating-a--pandas-series-using-linspace)
-  - [DataFrames](#dataframes)
-    - [Creating DataFrames from List of Lists](#creating-dataframes-from-list-of-lists)
-    - [Creating DataFrame Using Dictionary](#creating-dataframe-using-dictionary)
-    - [Creating DataFrames from a List of Dictionaries](#creating-dataframes-from-a-list-of-dictionaries)
-  - [Reading CSV File Using Pandas](#reading-csv-file-using-pandas)
-    - [Data Exploration](#data-exploration)
-  - [Modifying a DataFrame](#modifying-a-dataframe)
-    - [Creating a DataFrame](#creating-a-dataframe)
-    - [Adding a New Column](#adding-a-new-column)
-    - [Modifying column values](#modifying-column-values)
-    - [Formatting DataFrame columns](#formatting-dataframe-columns)
-  - [Checking data types of Column values](#checking-data-types-of-column-values)
-    - [Boolean Indexing](#boolean-indexing)
-  - [Exercises: Day 25](#exercises-day-25)
-
-# 📘 Day 25
+- [Pandas](#pandas)
+  - [Installing Pandas](#installing-pandas)
+  - [Importing Pandas](#importing-pandas)
+  - [Creating Pandas Series with Default Index](#creating-pandas-series-with-default-index)
+  - [Creating  Pandas Series with custom index](#creating--pandas-series-with-custom-index)
+  - [Creating Pandas Series from a Dictionary](#creating-pandas-series-from-a-dictionary)
+  - [Creating a Constant Pandas Series](#creating-a-constant-pandas-series)
+  - [Creating a  Pandas Series Using Linspace](#creating-a--pandas-series-using-linspace)
+- [DataFrames](#dataframes)
+  - [Creating DataFrames from List of Lists](#creating-dataframes-from-list-of-lists)
+  - [Creating DataFrame Using Dictionary](#creating-dataframe-using-dictionary)
+  - [Creating DataFrames from a List of Dictionaries](#creating-dataframes-from-a-list-of-dictionaries)
+- [Reading CSV File Using Pandas](#reading-csv-file-using-pandas)
+  - [Data Exploration](#data-exploration)
+- [Modifying a DataFrame](#modifying-a-dataframe)
+  - [Creating a DataFrame](#creating-a-dataframe)
+  - [Adding a New Column](#adding-a-new-column)
+  - [Modifying column values](#modifying-column-values)
+  - [Formatting DataFrame columns](#formatting-dataframe-columns)
+- [Checking data types of Column values](#checking-data-types-of-column-values)
+  - [Boolean Indexing](#boolean-indexing)
+- [Exercises: Day 25](#exercises-day-25)
 
 ## Pandas
 
-Pandas is an open source, high-performance, easy-to-use data structures and data analysis tools for the Python programming language.
-Pandas adds data structures and tools designed to work with table-like data which is *Series* and *Data Frames*.
+Pandas is an open source, high-performance, easy-to-use data structures and data
+analysis tools for the Python programming language.
+Pandas adds data structures and tools designed to work with table-like data which is
+*Series* and *Data Frames*.
 Pandas provides tools for data manipulation:
 
 - reshaping
@@ -61,12 +48,14 @@ If you are using anaconda, you do not have install pandas.
 ### Installing Pandas
 
 For Mac:
+
 ```py
 pip install conda
 conda install pandas
 ```
 
 For Windows:
+
 ```py
 pip install conda
 pip install pandas
@@ -74,7 +63,9 @@ pip install pandas
 
 Pandas data structure is based on *Series* and *DataFrames*.
 
-A *series* is a *column* and a DataFrame is a *multidimensional table* made up of collection of *series*. In order to create a pandas series we should use numpy to create a one dimensional arrays or a python list.
+A *series* is a *column* and a DataFrame is a *multidimensional table* made up of
+collection of *series*. In order to create a pandas series we should use numpy to create
+a one dimensional arrays or a python list.
 Let us see an example of a series:
 
 Names Pandas Series
@@ -89,17 +80,20 @@ Cities Series
 
 ![pandas series](../images/pandas-series-3.png)
 
-As you can see, pandas series is just one column of data. If we want to have multiple columns we use data frames. The example below shows pandas DataFrames.
+As you can see, pandas series is just one column of data. If we want to have multiple
+columns we use data frames. The example below shows pandas DataFrames.
 
 Let us see, an example of a pandas data frame:
 
 ![Pandas data frame](../images/pandas-dataframe-1.png)
 
-Data frame is a collection of rows and columns. Look at the table below; it has many more columns than the example above:
+Data frame is a collection of rows and columns. Look at the table below; it has many
+more columns than the example above:
 
 ![Pandas data frame](../images/pandas-dataframe-2.png)
 
-Next, we will see how to import pandas and how to create Series and DataFrames using pandas
+Next, we will see how to import pandas and how to create Series and DataFrames using
+pandas
 
 ### Importing Pandas
 
@@ -339,7 +333,8 @@ print(df)
 
 ## Reading CSV File Using Pandas
 
-To download the CSV file, what is needed in this example, console/command line is enough:
+To download the CSV file, what is needed in this example, console/command line is
+enough:
 
 ```sh
 curl -O https://raw.githubusercontent.com/Asabeneh/30-Days-Of-Python/master/data/weight-height.csv
@@ -361,7 +356,6 @@ Let us read only the first 5 rows using head()
 ```python
 print(df.head()) # give five rows we can increase the number of rows by passing argument to the head() method
 ```
-
 
 <table border="1" class="dataframe">
   <thead>
@@ -455,7 +449,10 @@ print(df.tail()) # tails give the last five rows, we can increase the rows by pa
   </tbody>
 </table>
 
-As you can see the csv file has three rows: Gender, Height and Weight. If the DataFrame would have a long rows, it would be hard to know all the columns. Therefore, we should use a method to know the columns.  we do not know the number of rows. Let's use shape method.
+As you can see the csv file has three rows: Gender, Height and Weight. If the DataFrame
+would have a long rows, it would be hard to know all the columns. Therefore, we should
+use a method to know the columns. we do not know the number of rows. Let's use shape
+method.
 
 ```python
 print(df.shape) # as you can see 10000 rows and three columns
@@ -628,7 +625,8 @@ Modifying a DataFrame:
 
 ### Creating a DataFrame
 
-As always, first we import the necessary packages. Now, lets import pandas and numpy, two best friends ever.
+As always, first we import the necessary packages. Now, lets import pandas and numpy,
+two best friends ever.
 
 ```python
 import pandas as pd
@@ -674,7 +672,8 @@ print(df)
 
 Adding a column to a DataFrame is like adding a key to a dictionary.
 
-First let's use the previous example to create a DataFrame. After we create the DataFrame, we will start modifying the columns and column values.
+First let's use the previous example to create a DataFrame. After we create the
+DataFrame, we will start modifying the columns and column values.
 
 ### Adding a New Column
 
@@ -768,9 +767,13 @@ print(df)
   </tbody>
 </table>
 
-As you can see in the DataFrame above, we did add new columns, Weight and Height. Let's add one additional column called BMI(Body Mass Index) by calculating their BMI using thier mass and height. BMI is mass divided by height squared (in meters) - Weight/Height * Height.
+As you can see in the DataFrame above, we did add new columns, Weight and Height. Let's
+add one additional column called BMI(Body Mass Index) by calculating their BMI using
+thier mass and height. BMI is mass divided by height squared (in meters) - Weight/Height *
+Height.
 
-As you can see, the height is in centimeters, so we shoud change it to meters. Let's modify the height row.
+As you can see, the height is in centimeters, so we shoud change it to meters. Let's
+modify the height row.
 
 ### Modifying column values
 
@@ -833,7 +836,6 @@ bmi = calculate_bmi()
 
 ```
 
-
 ```python
 df['BMI'] = bmi
 df
@@ -884,7 +886,8 @@ df
 
 ### Formatting DataFrame columns
 
-The BMI column values of the DataFrame are float with many significant digits after decimal. Let's change it to one significant digit after point.
+The BMI column values of the DataFrame are float with many significant digits after
+decimal. Let's change it to one significant digit after point.
 
 ```python
 df['BMI'] = round(df['BMI'], 1)
@@ -934,7 +937,8 @@ print(df)
   </tbody>
 </table>
 
-The information in the DataFrame seems not yet complete, let's add birth year and current year columns.
+The information in the DataFrame seems not yet complete, let's add birth year and
+current year columns.
 
 ```python
 birth_year = ['1769', '1985', '1990']
@@ -1030,7 +1034,8 @@ df['Current Year'].dtype
     dtype('int32')
 ```
 
-Now, the column values of birth year and current year are integers. We can calculate the age.
+Now, the column values of birth year and current year are integers. We can calculate the
+age.
 
 ```python
 ages = df['Current Year'] - df['Birth Year']
@@ -1102,7 +1107,9 @@ print(df)
   </tbody>
 </table>
 
-The person in the first row lived so far for 251 years. It is unlikely for someone to live so long. Either it is a typo or the data is cooked. So lets fill that data with average of the columns without including outlier.
+The person in the first row lived so far for 251 years. It is unlikely for someone to
+live so long. Either it is a typo or the data is cooked. So lets fill that data with
+average of the columns without including outlier.
 
 mean = (35 + 30)/ 2
 
@@ -1151,7 +1158,6 @@ print(df[df['Ages'] > 120])
     </tr>
   </tbody>
 </table>
-
 
 ```python
 print(df[df['Ages'] < 120])
@@ -1203,10 +1209,10 @@ print(df[df['Ages'] < 120])
 ## Exercises: Day 25
 
 1. Read the hacker_news.csv file from data directory
-1. Get the first five rows
-1. Get the last five rows
-1. Get the title column as pandas series
-1. Count the number of rows and columns
+2. Get the first five rows
+3. Get the last five rows
+4. Get the title column as pandas series
+5. Count the number of rows and columns
     - Filter the titles which contain python
     - Filter the titles which contain JavaScript
     - Explore the data and make sense of it

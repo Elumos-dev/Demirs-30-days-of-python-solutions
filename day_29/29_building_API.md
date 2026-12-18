@@ -1,24 +1,11 @@
-<div align="center">
-  <h1> 30 Days Of Python: Day 29 - Building an API </h1>
-  <a class="header-badge" target="_blank" href="https://www.linkedin.com/in/asabeneh/">
-  <img src="https://img.shields.io/badge/style--5eba00.svg?label=LinkedIn&logo=linkedin&style=social">
-  </a>
-  <a class="header-badge" target="_blank" href="https://twitter.com/Asabeneh">
-  <img alt="Twitter Follow" src="https://img.shields.io/twitter/follow/asabeneh?style=social">
-  </a>
+# Day 29: Building an API
 
-<sub>Author:
-<a href="https://www.linkedin.com/in/asabeneh/" target="_blank">Asabeneh Yetayeh</a><br>
-<small>Second Edition: July, 2021</small>
-</sub>
-
-</div>
+*By [Asabeneh Yetayeh](https://github.com/Asabeneh/30-Days-Of-Python) · Second Edition: July, 2021*
 
 [<< Day 28](../day_28/28_API.md) | [Day 29 >>](../day_30/30_conclusions.md)
 
-![30DaysOfPython](../images/30DaysOfPython_banner3@2x.png)
+## Contents
 
-- [Day 29](#day-29)
 - [Building API](#building-api)
   - [Structure of an API](#structure-of-an-api)
   - [Retrieving data using get](#retrieving-data-using-get)
@@ -28,32 +15,41 @@
   - [Deleting a document using Delete](#deleting-a-document-using-delete)
 - [💻 Exercises: Day 29](#-exercises-day-29)
 
-## Day 29
-
 ## Building API
 
+In this section, we will cove a RESTful API that uses HTTP request methods to GET, PUT,
+POST and DELETE data.
 
-In this section, we will cove a RESTful API that uses HTTP request methods to GET, PUT, POST and DELETE data.
+RESTful API is an application program interface (API) that uses HTTP requests to GET,
+PUT, POST and DELETE data. In the previous sections, we have learned about python, flask
+and mongoDB. We will use the knowledge we acquire to develop a RESTful API using python
+flask and mongoDB. Every application which has CRUD(Create, Read, Update, Delete)
+operation has an API to create data, to get data, to update data or to delete data from
+database.
 
-RESTful API is an application program interface (API) that uses HTTP requests to GET, PUT, POST and DELETE data. In the previous sections, we have learned about python, flask and mongoDB. We will use the knowledge we acquire to develop a RESTful API using python flask and mongoDB. Every application which has CRUD(Create, Read, Update, Delete) operation has an API to create data, to get data, to update data or to delete data from database.
-
-The browser can handle only get request. Therefore, we have to have a tool which can help us to handle all request methods(GET, POST, PUT, DELETE).
+The browser can handle only get request. Therefore, we have to have a tool which can
+help us to handle all request methods(GET, POST, PUT, DELETE).
 
 Examples of API
 
 - Countries API: https://restcountries.eu/rest/v2/all
 - Cats breed API: https://api.thecatapi.com/v1/breeds
 
-[Postman](https://www.getpostman.com/) is a very popular tool when it comes to API development. So, if you like to do this section you need to [download postman](https://www.getpostman.com/). An alternative of Postman is [Insomnia](https://insomnia.rest/download).
+[Postman](https://www.getpostman.com/) is a very popular tool when it comes to API
+development. So, if you like to do this section you need to [download
+postman](https://www.getpostman.com/). An alternative of Postman is
+[Insomnia](https://insomnia.rest/download).
 
 ![Postman](../images/postman.png)
 
 ### Structure of an API
 
-An API end point is a URL which can help to retrieve, create, update or delete a resource. The structure looks like this:
+An API end point is a URL which can help to retrieve, create, update or delete a
+resource. The structure looks like this:
 Example:
 https://api.twitter.com/1.1/lists/members.json
-Returns the members of the specified list. Private list members will only be shown if the authenticated user owns the specified list.
+Returns the members of the specified list. Private list members will only be shown if
+the authenticated user owns the specified list.
 The name of the company name followed by version followed by the purpose of the API.
 The methods:
 HTTP methods & URLs
@@ -67,7 +63,8 @@ PUT        Used for object update
 DELETE     Used for object deletion
 ```
 
-Let us build an API which collects information about 30DaysOfPython students. We will collect the name, country, city, date of birth, skills and bio.
+Let us build an API which collects information about 30DaysOfPython students. We will
+collect the name, country, city, date of birth, skills and bio.
 
 To implement this API, we will use:
 
@@ -78,7 +75,8 @@ To implement this API, we will use:
 
 ### Retrieving data using get
 
-In this step, let us use dummy data and return it as a json. To return it as json, will use json module and Response module.
+In this step, let us use dummy data and return it as a json. To return it as json, will
+use json module and Response module.
 
 ```py
 # let's import the flask
@@ -121,15 +119,18 @@ if __name__ == '__main__':
     app.run(debug=True, host='0.0.0.0', port=port)
 ```
 
-When you request the http://localhost:5000/api/v1.0/students url on the browser you will get this:
+When you request the http://localhost:5000/api/v1.0/students url on the browser you will
+get this:
 
 ![Get on browser](../images/get_on_browser.png)
 
-When you request the http://localhost:5000/api/v1.0/students url on the browser you will get this:
+When you request the http://localhost:5000/api/v1.0/students url on the browser you will
+get this:
 
 ![Get on postman](../images/get_on_postman.png)
 
-In stead of displaying dummy data let us connect the flask application with MongoDB and get data from mongoDB database.
+In stead of displaying dummy data let us connect the flask application with MongoDB and
+get data from mongoDB database.
 
 ```py
 # let's import the flask
@@ -159,7 +160,8 @@ if __name__ == '__main__':
     app.run(debug=True, host='0.0.0.0', port=port)
 ```
 
-By connecting the flask, we can fetch students collection data from the thirty_days_of_python database.
+By connecting the flask, we can fetch students collection data from the
+thirty_days_of_python database.
 
 ```sh
 [
@@ -496,7 +498,8 @@ if __name__ == '__main__':
 
 ## 💻 Exercises: Day 29
 
-1. Implement the above example and develop [this](https://thirtydayofpython-api.herokuapp.com/)
+1. Implement the above example and develop
+   [this](https://thirtydayofpython-api.herokuapp.com/)
 
 🎉 CONGRATULATIONS ! 🎉
 

@@ -1,45 +1,31 @@
-<div align="center">
-  <h1> 30 Days Of Python: Day 8 - Dictionaries</h1>
-  <a class="header-badge" target="_blank" href="https://www.linkedin.com/in/asabeneh/">
-  <img src="https://img.shields.io/badge/style--5eba00.svg?label=LinkedIn&logo=linkedin&style=social">
-  </a>
-  <a class="header-badge" target="_blank" href="https://twitter.com/Asabeneh">
-  <img alt="Twitter Follow" src="https://img.shields.io/twitter/follow/asabeneh?style=social">
-  </a>
+# Day 8: Dictionaries
 
-<sub>Author:
-<a href="https://www.linkedin.com/in/asabeneh/" target="_blank">Asabeneh Yetayeh</a><br>
-<small> Second Edition: July, 2021</small>
-</sub>
-
-</div>
+*By [Asabeneh Yetayeh](https://github.com/Asabeneh/30-Days-Of-Python) · Second Edition: July, 2021*
 
 [<< Day 7 ](../day_7/07_sets.md) | [Day 9 >>](../day_9/09_conditionals.md)
 
-![30DaysOfPython](../images/30DaysOfPython_banner3@2x.png)
+## Contents
 
-- [📘 Day 8](#-day-8)
-  - [Dictionaries](#dictionaries)
-    - [Creating a Dictionary](#creating-a-dictionary)
-    - [Dictionary Length](#dictionary-length)
-    - [Accessing Dictionary Items](#accessing-dictionary-items)
-    - [Adding Items to a Dictionary](#adding-items-to-a-dictionary)
-    - [Modifying Items in a Dictionary](#modifying-items-in-a-dictionary)
-    - [Checking Keys in a Dictionary](#checking-keys-in-a-dictionary)
-    - [Removing Key and Value Pairs from a Dictionary](#removing-key-and-value-pairs-from-a-dictionary)
-    - [Changing Dictionary to a List of Items](#changing-dictionary-to-a-list-of-items)
-    - [Clearing a Dictionary](#clearing-a-dictionary)
-    - [Deleting a Dictionary](#deleting-a-dictionary)
-    - [Copy a Dictionary](#copy-a-dictionary)
-    - [Getting Dictionary Keys as a List](#getting-dictionary-keys-as-a-list)
-    - [Getting Dictionary Values as a List](#getting-dictionary-values-as-a-list)
-  - [💻 Exercises: Day 8](#-exercises-day-8)
-
-# 📘 Day 8
+- [Dictionaries](#dictionaries)
+  - [Creating a Dictionary](#creating-a-dictionary)
+  - [Dictionary Length](#dictionary-length)
+  - [Accessing Dictionary Items](#accessing-dictionary-items)
+  - [Adding Items to a Dictionary](#adding-items-to-a-dictionary)
+  - [Modifying Items in a Dictionary](#modifying-items-in-a-dictionary)
+  - [Checking Keys in a Dictionary](#checking-keys-in-a-dictionary)
+  - [Removing Key and Value Pairs from a Dictionary](#removing-key-and-value-pairs-from-a-dictionary)
+  - [Changing Dictionary to a List of Items](#changing-dictionary-to-a-list-of-items)
+  - [Clearing a Dictionary](#clearing-a-dictionary)
+  - [Deleting a Dictionary](#deleting-a-dictionary)
+  - [Copy a Dictionary](#copy-a-dictionary)
+  - [Getting Dictionary Keys as a List](#getting-dictionary-keys-as-a-list)
+  - [Getting Dictionary Values as a List](#getting-dictionary-values-as-a-list)
+- [💻 Exercises: Day 8](#-exercises-day-8)
 
 ## Dictionaries
 
-A dictionary is a collection of unordered, modifiable(mutable) paired (key: value) data type.
+A dictionary is a collection of unordered, modifiable(mutable) paired (key: value) data
+type.
 
 ### Creating a Dictionary
 
@@ -69,7 +55,8 @@ person = {
     }
 ```
 
-The dictionary above shows that a value could be any data types:string, boolean, list, tuple, set or a dictionary.
+The dictionary above shows that a value could be any data types:string, boolean, list,
+tuple, set or a dictionary.
 
 ### Dictionary Length
 
@@ -134,7 +121,10 @@ print(person['address']['street']) # Space street
 print(person['city'])       # Error
 ```
 
-Accessing an item by key name raises an error if the key does not exist. To avoid this error first we have to check if a key exist or we can use the _get_ method. The get method returns None, which is a NoneType object data type, if the key does not exist.
+Accessing an item by key name raises an error if the key does not exist. To avoid this
+error first we have to check if a key exist or we can use the _get_ method. The get
+method returns None, which is a NoneType object data type, if the key does not exist.
+
 ```py
 person = {
     'first_name':'Asabeneh',
@@ -291,7 +281,8 @@ del dct
 
 ### Copy a Dictionary
 
-We can copy a dictionary using a _copy()_ method. Using copy we can avoid mutation of the original dictionary.
+We can copy a dictionary using a _copy()_ method. Using copy we can avoid mutation of
+the original dictionary.
 
 ```py
 # syntax
@@ -321,13 +312,16 @@ values = dct.values()
 print(values)     # dict_values(['value1', 'value2', 'value3', 'value4'])
 ```
 
-🌕 You are astonishing. Now, you are super charged with the power of dictionaries. You have just completed day 8 challenges and you are 8 steps a head in to your way to greatness. Now do some exercises for your brain and  muscles.
+🌕 You are astonishing. Now, you are super charged with the power of dictionaries. You
+have just completed day 8 challenges and you are 8 steps a head in to your way to
+greatness. Now do some exercises for your brain and muscles.
 
 ## 💻 Exercises: Day 8
 
 1. Create  an empty dictionary called dog
 2. Add name, color, breed, legs, age to the dog dictionary
-3. Create a student dictionary and add first_name, last_name, gender, age, marital status, skills, country, city and address as keys for the dictionary
+3. Create a student dictionary and add first_name, last_name, gender, age, marital
+   status, skills, country, city and address as keys for the dictionary
 4. Get the length of the student dictionary
 5. Get the value of skills and check the data type, it should be a list
 6. Modify the skills values by adding one or two skills

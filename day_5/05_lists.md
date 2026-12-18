@@ -1,60 +1,50 @@
-<div align="center">
-  <h1> 30 Days Of Python: Day 5 - Lists</h1>
-  <a class="header-badge" target="_blank" href="https://www.linkedin.com/in/asabeneh/">
-  <img src="https://img.shields.io/badge/style--5eba00.svg?label=LinkedIn&logo=linkedin&style=social">
-  </a>
-  <a class="header-badge" target="_blank" href="https://twitter.com/Asabeneh">
-  <img alt="Twitter Follow" src="https://img.shields.io/twitter/follow/asabeneh?style=social">
-  </a>
+# Day 5: Lists
 
-<sub>Author:
-<a href="https://www.linkedin.com/in/asabeneh/" target="_blank">Asabeneh Yetayeh</a><br>
-<small> Second Edition: July - 2021</small>
-</sub>
-
-</div>
+*By [Asabeneh Yetayeh](https://github.com/Asabeneh/30-Days-Of-Python) · Second Edition: July, 2021*
 
 [<< Day 4](../day_4/04_strings.md) | [Day 6 >>](../day_6/06_tuples.md)
 
-![30DaysOfPython](../images/30DaysOfPython_banner3@2x.png)
+## Contents
 
-- [Day 5](#day-5)
-  - [Lists](#lists)
-    - [How to Create a List](#how-to-create-a-list)
-    - [Accessing List Items Using Positive Indexing](#accessing-list-items-using-positive-indexing)
-    - [Accessing List Items Using Negative Indexing](#accessing-list-items-using-negative-indexing)
-    - [Unpacking List Items](#unpacking-list-items)
-    - [Slicing Items from a List](#slicing-items-from-a-list)
-    - [Modifying Lists](#modifying-lists)
-    - [Checking Items in a List](#checking-items-in-a-list)
-    - [Adding Items to a List](#adding-items-to-a-list)
-    - [Inserting Items into a List](#inserting-items-into-a-list)
-    - [Removing Items from a List](#removing-items-from-a-list)
-    - [Removing Items Using Pop](#removing-items-using-pop)
-    - [Removing Items Using Del](#removing-items-using-del)
-    - [Clearing List Items](#clearing-list-items)
-    - [Copying a List](#copying-a-list)
-    - [Joining Lists](#joining-lists)
-    - [Counting Items in a List](#counting-items-in-a-list)
-    - [Finding Index of an Item](#finding-index-of-an-item)
-    - [Reversing a List](#reversing-a-list)
-    - [Sorting List Items](#sorting-list-items)
-  - [💻 Exercises: Day 5](#-exercises-day-5)
-    - [Exercises: Level 1](#exercises-level-1)
-    - [Exercises: Level 2](#exercises-level-2)
-
-# Day 5
+- [Lists](#lists)
+  - [How to Create a List](#how-to-create-a-list)
+  - [Accessing List Items Using Positive Indexing](#accessing-list-items-using-positive-indexing)
+  - [Accessing List Items Using Negative Indexing](#accessing-list-items-using-negative-indexing)
+  - [Unpacking List Items](#unpacking-list-items)
+  - [Slicing Items from a List](#slicing-items-from-a-list)
+  - [Modifying Lists](#modifying-lists)
+  - [Checking Items in a List](#checking-items-in-a-list)
+  - [Adding Items to a List](#adding-items-to-a-list)
+  - [Inserting Items into a List](#inserting-items-into-a-list)
+  - [Removing Items from a List](#removing-items-from-a-list)
+  - [Removing Items Using Pop](#removing-items-using-pop)
+  - [Removing Items Using Del](#removing-items-using-del)
+  - [Clearing List Items](#clearing-list-items)
+  - [Copying a List](#copying-a-list)
+  - [Joining Lists](#joining-lists)
+  - [Counting Items in a List](#counting-items-in-a-list)
+  - [Finding Index of an Item](#finding-index-of-an-item)
+  - [Reversing a List](#reversing-a-list)
+  - [Sorting List Items](#sorting-list-items)
+- [💻 Exercises: Day 5](#-exercises-day-5)
+  - [Exercises: Level 1](#exercises-level-1)
+  - [Exercises: Level 2](#exercises-level-2)
 
 ## Lists
 
 There are four collection data types in Python :
 
-- List: is a collection which is ordered and changeable(modifiable). Allows duplicate members.
-- Tuple: is a collection which is ordered and unchangeable or unmodifiable(immutable). Allows duplicate members.
-- Set: is a collection which is unordered, un-indexed and unmodifiable, but we can add new items to the set. Duplicate members are not allowed.
-- Dictionary: is a collection which is unordered, changeable(modifiable) and indexed. No duplicate members.
+- List: is a collection which is ordered and changeable(modifiable). Allows duplicate
+  members.
+- Tuple: is a collection which is ordered and unchangeable or unmodifiable(immutable).
+  Allows duplicate members.
+- Set: is a collection which is unordered, un-indexed and unmodifiable, but we can add
+  new items to the set. Duplicate members are not allowed.
+- Dictionary: is a collection which is unordered, changeable(modifiable) and indexed. No
+  duplicate members.
 
-A list is collection of different data types which is ordered and modifiable(mutable). A list can be empty or it may have different data type items.
+A list is collection of different data types which is ordered and modifiable(mutable). A
+list can be empty or it may have different data type items.
 
 ### How to Create a List
 
@@ -128,7 +118,8 @@ Number of countries: 5
 
 ### Accessing List Items Using Positive Indexing
 
-We access each item in a list using their index. A list index starts from 0. The picture below shows clearly where the index starts
+We access each item in a list using their index. A list index starts from 0. The picture
+below shows clearly where the index starts
 ![List index](../images/list_index.png)
 
 ```py
@@ -146,7 +137,8 @@ last_fruit = fruits[last_index]
 
 ### Accessing List Items Using Negative Indexing
 
-Negative indexing means beginning from the end, -1 refers to the last item, -2 refers to the second last item.
+Negative indexing means beginning from the end, -1 refers to the last item, -2 refers to
+the second last item.
 
 ![List negative indexing](../images/list_negative_indexing.png)
 
@@ -200,7 +192,9 @@ print(es)
 
 ### Slicing Items from a List
 
-- Positive Indexing: We can specify a range of positive indexes by specifying the start, end and step, the return value will be a new list. (default values for start = 0, end = len(lst) - 1 (last item), step = 1)
+- Positive Indexing: We can specify a range of positive indexes by specifying the start,
+  end and step, the return value will be a new list. (default values for start = 0, end =
+  len(lst) - 1 (last item), step = 1)
 
 ```py
 fruits = ['banana', 'orange', 'mango', 'lemon']
@@ -212,7 +206,8 @@ orange_mango_lemon = fruits[1:]
 orange_and_lemon = fruits[::2] # here we used a 3rd argument, step. It will take every 2cnd item - ['banana', 'mango']
 ```
 
-- Negative Indexing: We can specify a range of negative indexes by specifying the start, end and step, the return value will be a new list.
+- Negative Indexing: We can specify a range of negative indexes by specifying the start,
+  end and step, the return value will be a new list.
 
 ```py
 fruits = ['banana', 'orange', 'mango', 'lemon']
@@ -269,7 +264,9 @@ print(fruits)
 
 ### Inserting Items into a List
 
-We can use *insert()* method to insert a single item at a specified index in a list. Note that other items are shifted to the right. The *insert()* methods takes two arguments:index and an item to insert.
+We can use *insert()* method to insert a single item at a specified index in a list.
+Note that other items are shifted to the right. The *insert()* methods takes two
+arguments:index and an item to insert.
 
 ```py
 # syntax
@@ -305,7 +302,8 @@ print(fruits)  # ['orange', 'mango', 'banana']
 
 ### Removing Items Using Pop
 
-The *pop()* method removes the specified index, (or the last item if index is not specified):
+The *pop()* method removes the specified index, (or the last item if index is not
+specified):
 
 ```py
 # syntax
@@ -325,7 +323,8 @@ print(fruits)       # ['orange', 'mango']
 
 ### Removing Items Using Del
 
-The *del* keyword removes the specified index and it can also be used to delete items within index range. It can also delete the list completely
+The *del* keyword removes the specified index and it can also be used to delete items
+within index range. It can also delete the list completely
 
 ```py
 # syntax
@@ -364,7 +363,11 @@ print(fruits)       # []
 
 ### Copying a List
 
-It is possible to copy a list by reassigning it to a new variable in the following way: list2 = list1. Now, list2 is a reference of list1, any changes we make in list2 will also modify the original, list1. But there are lots of case in which we do not like to modify the original instead we like to have a different copy. One of way of avoiding the problem above is using _copy()_.
+It is possible to copy a list by reassigning it to a new variable in the following way:
+list2 = list1. Now, list2 is a reference of list1, any changes we make in list2 will
+also modify the original, list1. But there are lots of case in which we do not like to
+modify the original instead we like to have a different copy. One of way of avoiding the
+problem above is using _copy()_.
 
 ```py
 # syntax
@@ -485,7 +488,10 @@ print(ages) # [24, 25, 24, 26, 25, 24, 19, 22]
 
 ### Sorting List Items
 
-To sort lists we can use _sort()_ method or _sorted()_ built-in functions. The _sort()_ method reorders the list items in ascending order and modifies the original list. If an argument of _sort()_ method reverse is equal to true, it will arrange the list in descending order.
+To sort lists we can use _sort()_ method or _sorted()_ built-in functions. The _sort()_
+method reorders the list items in ascending order and modifies the original list. If an
+argument of _sort()_ method reverse is equal to true, it will arrange the list in
+descending order.
 
 - sort(): this method modifies the original list
 
@@ -524,7 +530,9 @@ To sort lists we can use _sort()_ method or _sorted()_ built-in functions. The _
   print(fruits)     # ['orange', 'mango', 'lemon', 'banana']
   ```
 
-🌕 You are diligent and you have already achieved quite a lot. You have just completed day 5 challenges and you are 5 steps a head in to your way to greatness. Now do some exercises for your brain and muscles.
+🌕 You are diligent and you have already achieved quite a lot. You have just completed
+day 5 challenges and you are 5 steps a head in to your way to greatness. Now do some
+exercises for your brain and muscles.
 
 ## 💻 Exercises: Day 5
 
@@ -534,8 +542,10 @@ To sort lists we can use _sort()_ method or _sorted()_ built-in functions. The _
 2. Declare a list with more than 5 items
 3. Find the length of your list
 4. Get the first item, the middle item and the last item of the list
-5. Declare a list called mixed_data_types, put your(name, age, height, marital status, address)
-6. Declare a list variable named it_companies and assign initial values Facebook, Google, Microsoft, Apple, IBM, Oracle and Amazon.
+5. Declare a list called mixed_data_types, put your(name, age, height, marital status,
+   address)
+6. Declare a list variable named it_companies and assign initial values Facebook,
+   Google, Microsoft, Apple, IBM, Oracle and Amazon.
 7. Print the list using _print()_
 8. Print the number of companies in the list
 9. Print the first, middle and last company
@@ -562,7 +572,8 @@ To sort lists we can use _sort()_ method or _sorted()_ built-in functions. The _
     back_end = ['Node','Express', 'MongoDB']
     ```
 
-27. After joining the lists in question 26. Copy the joined list and assign it to a variable full_stack, then insert Python and SQL after Redux.
+27. After joining the lists in question 26. Copy the joined list and assign it to a
+    variable full_stack, then insert Python and SQL after Redux.
 
 ### Exercises: Level 2
 
@@ -579,9 +590,12 @@ ages = [19, 22, 19, 24, 20, 25, 26, 24, 25, 24]
 - Find the range of the ages (max minus min)
 - Compare the value of (min - average) and (max - average), use _abs()_ method
 
-1. Find the middle country(ies) in the [countries list](https://github.com/Asabeneh/30-Days-Of-Python/tree/master/data/countries.py)
-1. Divide the countries list into two equal lists if it is even if not one more country for the first half.
-1. ['China', 'Russia', 'USA', 'Finland', 'Sweden', 'Norway', 'Denmark']. Unpack the first three countries and the rest as scandic countries.
+1. Find the middle country(ies) in the [countries
+   list](https://github.com/Asabeneh/30-Days-Of-Python/tree/master/data/countries.py)
+2. Divide the countries list into two equal lists if it is even if not one more country
+   for the first half.
+3. ['China', 'Russia', 'USA', 'Finland', 'Sweden', 'Norway', 'Denmark']. Unpack the
+   first three countries and the rest as scandic countries.
 
 🎉 CONGRATULATIONS ! 🎉
 

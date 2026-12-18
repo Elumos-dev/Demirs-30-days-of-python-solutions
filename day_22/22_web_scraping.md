@@ -1,38 +1,27 @@
-<div align="center">
-  <h1> 30 Days Of Python: Day 22 - Web Scraping </h1>
-  <a class="header-badge" target="_blank" href="https://www.linkedin.com/in/asabeneh/">
-  <img src="https://img.shields.io/badge/style--5eba00.svg?label=LinkedIn&logo=linkedin&style=social">
-  </a>
-  <a class="header-badge" target="_blank" href="https://twitter.com/Asabeneh">
-  <img alt="Twitter Follow" src="https://img.shields.io/twitter/follow/asabeneh?style=social">
-  </a>
+# Day 22: Web Scraping
 
-<sub>Author:
-<a href="https://www.linkedin.com/in/asabeneh/" target="_blank">Asabeneh Yetayeh</a><br>
-<small> Second Edition: July, 2021</small>
-</sub>
-</div>
+*By [Asabeneh Yetayeh](https://github.com/Asabeneh/30-Days-Of-Python) · Second Edition: July, 2021*
 
 [<< Day 21](../day_21/21_classes_and_objects.md) | [Day 23 >>](../day_23/23_virtual_environment.md)
 
-![30DaysOfPython](../images/30DaysOfPython_banner3@2x.png)
+## Contents
 
-- [📘 Day 22](#-day-22)
-  - [Python Web Scraping](#python-web-scraping)
-    - [What is Web Scrapping](#what-is-web-scrapping)
-  - [💻 Exercises: Day 22](#-exercises-day-22)
-
-# 📘 Day 22
+- [Python Web Scraping](#python-web-scraping)
+  - [What is Web Scrapping](#what-is-web-scrapping)
+- [💻 Exercises: Day 22](#-exercises-day-22)
 
 ## Python Web Scraping
 
 ### What is Web Scrapping
 
-The internet is full of huge amount of data which can be used for different purposes. To collect this data we need to know how to scrape data from a website.
+The internet is full of huge amount of data which can be used for different purposes. To
+collect this data we need to know how to scrape data from a website.
 
-Web scraping is the process of extracting and collecting data from websites and storing it on a local machine or in a database.
+Web scraping is the process of extracting and collecting data from websites and storing
+it on a local machine or in a database.
 
-In this section, we will use beautifulsoup and requests package to scrape data. The package version we are using is beautifulsoup 4.
+In this section, we will use beautifulsoup and requests package to scrape data. The
+package version we are using is beautifulsoup 4.
 
 To start scraping websites you need _requests_, _beautifoulSoup4_ and a _website_.
 
@@ -41,7 +30,8 @@ pip install requests
 pip install beautifulsoup4
 ```
 
-To scrape data from websites, basic understanding of HTML tags and CSS selectors is needed. We target content from a website using HTML tags, classes or/and ids.
+To scrape data from websites, basic understanding of HTML tags and CSS selectors is
+needed. We target content from a website using HTML tags, classes or/and ids.
 Let us import the requests and BeautifulSoup module
 
 ```py
@@ -92,16 +82,23 @@ for td in table.find('tr').find_all('td'):
     print(td.text)
 ```
 
-If you run this code, you can see that the extraction is half done. You can continue doing it because it is part of exercise 1.
-For reference check the [beautifulsoup documentation](https://www.crummy.com/software/BeautifulSoup/bs4/doc/#quick-start)
+If you run this code, you can see that the extraction is half done. You can continue
+doing it because it is part of exercise 1.
+For reference check the [beautifulsoup
+documentation](https://www.crummy.com/software/BeautifulSoup/bs4/doc/#quick-start)
 
-🌕 You are so special, you are progressing everyday. You are left with only eight days to your way to greatness. Now do some exercises for your brain and muscles.
+🌕 You are so special, you are progressing everyday. You are left with only eight days to
+your way to greatness. Now do some exercises for your brain and muscles.
 
 ## 💻 Exercises: Day 22
 
-1. Scrape the following website and store the data as json file(url = 'http://www.bu.edu/president/boston-university-facts-stats/').
-1. Extract the table in this url (https://archive.ics.uci.edu/ml/datasets.php) and change it to a json file
-2. Scrape the presidents table and store the data as json(https://en.wikipedia.org/wiki/List_of_presidents_of_the_United_States). The table is not very structured and the scrapping may take very long time.
+1. Scrape the following website and store the data as json file(url =
+   'http://www.bu.edu/president/boston-university-facts-stats/').
+2. Extract the table in this url (https://archive.ics.uci.edu/ml/datasets.php) and
+   change it to a json file
+3. Scrape the presidents table and store the data as
+   json(https://en.wikipedia.org/wiki/List_of_presidents_of_the_United_States). The
+   table is not very structured and the scrapping may take very long time.
 
 🎉 CONGRATULATIONS ! 🎉
 

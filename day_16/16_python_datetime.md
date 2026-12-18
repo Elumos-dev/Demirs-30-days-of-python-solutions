@@ -1,32 +1,20 @@
-<div align="center">
-  <h1> 30 Days Of Python: Day 16 - Python Date time </h1>
-  <a class="header-badge" target="_blank" href="https://www.linkedin.com/in/asabeneh/">
-  <img src="https://img.shields.io/badge/style--5eba00.svg?label=LinkedIn&logo=linkedin&style=social">
-  </a>
-  <a class="header-badge" target="_blank" href="https://twitter.com/Asabeneh">
-  <img alt="Twitter Follow" src="https://img.shields.io/twitter/follow/asabeneh?style=social">
-  </a>
+# Day 16: Python Date time
 
-  <sub>Author:
-  <a href="https://www.linkedin.com/in/asabeneh/" target="_blank">Asabeneh Yetayeh</a><br>
-  <small>Second Edition: July, 2021</small>
-  </sub>
-</div>
+*By [Asabeneh Yetayeh](https://github.com/Asabeneh/30-Days-Of-Python) · Second Edition: July, 2021*
 
 [<< Day 15](../day_15/15_python_type_errors.md) | [Day 17 >>](../day_17/17_exception_handling.md)
 
-![30DaysOfPython](../images/30DaysOfPython_banner3@2x.png)
-- [📘 Day 16](#-day-16)
-  - [Python *datetime*](#python-datetime)
-    - [Getting *datetime* Information](#getting-datetime-information)
-    - [Formatting Date Output Using *strftime*](#formatting-date-output-using-strftime)
-    - [String to Time Using *strptime*](#string-to-time-using-strptime)
-    - [Using *date* from *datetime*](#using-date-from-datetime)
-    - [Time Objects to Represent Time](#time-objects-to-represent-time)
-    - [Difference Between Two Points in Time Using](#difference-between-two-points-in-time-using)
-    - [Difference Between Two Points in Time Using *timedelta*](#difference-between-two-points-in-time-using-timedelta)
-  - [💻 Exercises: Day 16](#-exercises-day-16)
-# 📘 Day 16
+## Contents
+
+- [Python *datetime*](#python-datetime)
+  - [Getting *datetime* Information](#getting-datetime-information)
+  - [Formatting Date Output Using *strftime*](#formatting-date-output-using-strftime)
+  - [String to Time Using *strptime*](#string-to-time-using-strptime)
+  - [Using *date* from *datetime*](#using-date-from-datetime)
+  - [Time Objects to Represent Time](#time-objects-to-represent-time)
+  - [Difference Between Two Points in Time Using](#difference-between-two-points-in-time-using)
+  - [Difference Between Two Points in Time Using *timedelta*](#difference-between-two-points-in-time-using-timedelta)
+- [💻 Exercises: Day 16](#-exercises-day-16)
 
 ## Python *datetime*
 
@@ -38,7 +26,9 @@ print(dir(datetime))
 ['MAXYEAR', 'MINYEAR', '__builtins__', '__cached__', '__doc__', '__file__', '__loader__', '__name__', '__package__', '__spec__', 'date', 'datetime', 'datetime_CAPI', 'sys', 'time', 'timedelta', 'timezone', 'tzinfo']
 ```
 
-With dir or help built-in commands it is possible to know the available functions in a certain module. As you can see, in the datetime module there are many functions, but we will focus on _date_, _datetime_, _time_ and _timedelta_. Let se see them one by one.
+With dir or help built-in commands it is possible to know the available functions in a
+certain module. As you can see, in the datetime module there are many functions, but we
+will focus on _date_, _datetime_, _time_ and _timedelta_. Let se see them one by one.
 
 ### Getting *datetime* Information
 
@@ -58,7 +48,8 @@ print('timestamp', timestamp)
 print(f'{day}/{month}/{year}, {hour}:{minute}')  # 8/7/2021, 7:38
 ```
 
-Timestamp or Unix timestamp is the number of seconds elapsed from 1st of January 1970 UTC.
+Timestamp or Unix timestamp is the number of seconds elapsed from 1st of January 1970
+UTC.
 
 ### Formatting Date Output Using *strftime*
 
@@ -77,7 +68,8 @@ print(f'{day}/{month}/{year}, {hour}:{minute}')  # 1/1/2020, 0:0
 
 ```
 
-Formatting date time using *strftime* method and the documentation can be found [here](https://strftime.org/).
+Formatting date time using *strftime* method and the documentation can be found
+[here](https://strftime.org/).
 
 ```py
 from datetime import datetime
@@ -99,12 +91,16 @@ time one: 12/05/2019, 01:05:01
 time two: 05/12/2019, 01:05:01
 ```
 
-Here are all the _strftime_ symbols we use to format time. An example of all the formats for this module.
+Here are all the _strftime_ symbols we use to format time. An example of all the formats
+for this module.
 
 ![strftime](../images/strftime.png)
 
 ### String to Time Using *strptime*
-Here is a [documentation](https://www.programiz.com/python-programming/datetime/strptime) hat helps to understand the format. 
+
+Here is a
+[documentation](https://www.programiz.com/python-programming/datetime/strptime) hat
+helps to understand the format.
 
 ```py
 from datetime import datetime
@@ -189,7 +185,8 @@ print("t3 =", t3)
     t3 = 86 days, 22:56:50
 ```
 
-🌕 You are an extraordinary. You are 16 steps a head to your way to greatness. Now do some exercises for your brain and muscles.
+🌕 You are an extraordinary. You are 16 steps a head to your way to greatness. Now do
+some exercises for your brain and muscles.
 
 ## 💻 Exercises: Day 16
 
@@ -201,7 +198,7 @@ print("t3 =", t3)
 6. Think, what can you use the datetime module for? Examples:
    - Time series analysis
    - To get a timestamp of any activities in an application
-   - Adding posts on a blog 
+   - Adding posts on a blog
 
 🎉 CONGRATULATIONS ! 🎉
 

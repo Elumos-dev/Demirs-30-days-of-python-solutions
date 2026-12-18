@@ -1,54 +1,45 @@
-<div align="center">
-  <h1> 30 Days Of Python: Day 7 - Sets</h1>
-  <a class="header-badge" target="_blank" href="https://www.linkedin.com/in/asabeneh/">
-  <img src="https://img.shields.io/badge/style--5eba00.svg?label=LinkedIn&logo=linkedin&style=social">
-  </a>
-  <a class="header-badge" target="_blank" href="https://twitter.com/Asabeneh">
-  <img alt="Twitter Follow" src="https://img.shields.io/twitter/follow/asabeneh?style=social">
-  </a>
+# Day 7: Sets
 
-<sub>Author:
-<a href="https://www.linkedin.com/in/asabeneh/" target="_blank">Asabeneh Yetayeh</a><br>
-<small> Second Edition: July, 2021</small>
-</sub>
-
-</div>
+*By [Asabeneh Yetayeh](https://github.com/Asabeneh/30-Days-Of-Python) · Second Edition: July, 2021*
 
 [<< Day 6](../day_6/06_tuples.md) | [Day 8 >>](../day_8/08_dictionaries.md)
 
-![30DaysOfPython](../images/30DaysOfPython_banner3@2x.png)
+## Contents
 
-- [📘 Day 7](#-day-7)
-  - [Sets](#sets)
-    - [Creating a Set](#creating-a-set)
-    - [Getting Set's Length](#getting-sets-length)
-    - [Accessing Items in a Set](#accessing-items-in-a-set)
-    - [Checking an Item](#checking-an-item)
-    - [Adding Items to a Set](#adding-items-to-a-set)
-    - [Removing Items from a Set](#removing-items-from-a-set)
-    - [Clearing Items in a Set](#clearing-items-in-a-set)
-    - [Deleting a Set](#deleting-a-set)
-    - [Converting List to Set](#converting-list-to-set)
-    - [Joining Sets](#joining-sets)
-    - [Finding Intersection Items](#finding-intersection-items)
-    - [Checking Subset and Super Set](#checking-subset-and-super-set)
-    - [Checking the Difference Between Two Sets](#checking-the-difference-between-two-sets)
-    - [Finding Symmetric Difference Between Two Sets](#finding-symmetric-difference-between-two-sets)
-    - [Joining Sets](#joining-sets-1)
-  - [💻 Exercises: Day 7](#-exercises-day-7)
-    - [Exercises: Level 1](#exercises-level-1)
-    - [Exercises: Level 2](#exercises-level-2)
-    - [Exercises: Level 3](#exercises-level-3)
-
-# 📘 Day 7
+- [Sets](#sets)
+  - [Creating a Set](#creating-a-set)
+  - [Getting Set's Length](#getting-sets-length)
+  - [Accessing Items in a Set](#accessing-items-in-a-set)
+  - [Checking an Item](#checking-an-item)
+  - [Adding Items to a Set](#adding-items-to-a-set)
+  - [Removing Items from a Set](#removing-items-from-a-set)
+  - [Clearing Items in a Set](#clearing-items-in-a-set)
+  - [Deleting a Set](#deleting-a-set)
+  - [Converting List to Set](#converting-list-to-set)
+  - [Joining Sets](#joining-sets)
+  - [Finding Intersection Items](#finding-intersection-items)
+  - [Checking Subset and Super Set](#checking-subset-and-super-set)
+  - [Checking the Difference Between Two Sets](#checking-the-difference-between-two-sets)
+  - [Finding Symmetric Difference Between Two Sets](#finding-symmetric-difference-between-two-sets)
+  - [Joining Sets](#joining-sets-1)
+- [💻 Exercises: Day 7](#-exercises-day-7)
+  - [Exercises: Level 1](#exercises-level-1)
+  - [Exercises: Level 2](#exercises-level-2)
+  - [Exercises: Level 3](#exercises-level-3)
 
 ## Sets
 
-Set is a collection of items. Let me take you back to your elementary or high school Mathematics lesson. The Mathematics definition of a set can be applied also in Python. Set is a collection of unordered and un-indexed distinct elements. In Python set is used to store unique items, and it is possible to find the _union_, _intersection_, _difference_, _symmetric difference_, _subset_, _super set_ and _disjoint set_ among sets.
+Set is a collection of items. Let me take you back to your elementary or high school
+Mathematics lesson. The Mathematics definition of a set can be applied also in Python.
+Set is a collection of unordered and un-indexed distinct elements. In Python set is used
+to store unique items, and it is possible to find the _union_, _intersection_,
+_difference_, _symmetric difference_, _subset_, _super set_ and _disjoint set_ among
+sets.
 
 ### Creating a Set
 
-To create an empty set, we use the set() function. Empty curly brackets {} will create a dictionary. 
+To create an empty set, we use the set() function. Empty curly brackets {} will create a
+dictionary.
 
 - Creating an empty set
 
@@ -129,7 +120,8 @@ fruits.add('lime')
 ```
 
 - Add multiple items using _update()_
-  The _update()_ allows to add multiple items to a set. The _update()_ takes a list argument.
+  The _update()_ allows to add multiple items to a set. The _update()_ takes a list
+  argument.
 
 ```py
 # syntax
@@ -147,7 +139,9 @@ fruits.update(vegetables)
 
 ### Removing Items from a Set
 
-We can remove an item from a set using _remove()_ method. If the item is not found _remove()_ method will raise errors, so it is good to check if the item exist in the given set. However, _discard()_ method doesn't raise any errors.
+We can remove an item from a set using _remove()_ method. If the item is not found
+_remove()_ method will raise errors, so it is good to check if the item exist in the
+given set. However, _discard()_ method doesn't raise any errors.
 
 ```py
 # syntax
@@ -209,7 +203,8 @@ del fruits
 
 ### Converting List to Set
 
-We can convert list to set and set to list. Converting list to set removes duplicates and only unique items will be reserved.
+We can convert list to set and set to list. Converting list to set removes duplicates
+and only unique items will be reserved.
 
 ```py
 # syntax
@@ -268,7 +263,8 @@ print(fruits) # {'lemon', 'carrot', 'tomato', 'banana', 'mango', 'orange', 'cabb
 
 ### Finding Intersection Items
 
-Intersection returns a set of items which are in both the sets or using _&_ symbol. See the example
+Intersection returns a set of items which are in both the sets or using _&_ symbol. See
+the example
 
 ```py
 # syntax
@@ -348,7 +344,9 @@ dragon.difference(python)     # {'d', 'r', 'a', 'g'}
 
 ### Finding Symmetric Difference Between Two Sets
 
-It returns the symmetric difference between two sets. It means that it returns a set that contains all items from both sets, except items that are present in both sets, mathematically: (A\B) ∪ (B\A)
+It returns the symmetric difference between two sets. It means that it returns a set
+that contains all items from both sets, except items that are present in both sets,
+mathematically: (A\B) ∪ (B\A)
 
 ```py
 # syntax
@@ -373,7 +371,8 @@ python.symmetric_difference(dragon)  # {'r', 't', 'p', 'y', 'g', 'a', 'd', 'h'}
 
 ### Joining Sets
 
-If two sets do not have a common item or items we call them disjoint sets. We can check if two sets are joint or disjoint using _isdisjoint()_ method.
+If two sets do not have a common item or items we call them disjoint sets. We can check
+if two sets are joint or disjoint using _isdisjoint()_ method.
 
 ```py
 # syntax
@@ -394,7 +393,8 @@ dragon = {'d', 'r', 'a', 'g', 'o','n'}
 python.isdisjoint(dragon)  # False, there are common items {'o', 'n'}
 ```
 
-🌕 You are a rising star . You have just completed day 7 challenges and you are 7 steps ahead in to your way to greatness. Now do some exercises for your brain and muscles.
+🌕 You are a rising star . You have just completed day 7 challenges and you are 7 steps
+ahead in to your way to greatness. Now do some exercises for your brain and muscles.
 
 ## 💻 Exercises: Day 7
 
@@ -426,9 +426,11 @@ age = [22, 19, 24, 25, 26, 24, 25, 24]
 
 ### Exercises: Level 3
 
-1. Convert the ages to a set and compare the length of the list and the set, which one is bigger?
+1. Convert the ages to a set and compare the length of the list and the set, which one
+   is bigger?
 2. Explain the difference between the following data types: string, list, tuple and set
-3. _I am a teacher and I love to inspire and teach people._ How many unique words have been used in the sentence? Use the split methods and set to get the unique words.
+3. _I am a teacher and I love to inspire and teach people._ How many unique words have
+   been used in the sentence? Use the split methods and set to get the unique words.
 
 🎉 CONGRATULATIONS ! 🎉
 

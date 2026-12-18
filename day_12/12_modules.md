@@ -1,54 +1,42 @@
-<div align="center">
-  <h1> 30 Days Of Python: Day 12 - Modules </h1>
-  <a class="header-badge" target="_blank" href="https://www.linkedin.com/in/asabeneh/">
-  <img src="https://img.shields.io/badge/style--5eba00.svg?label=LinkedIn&logo=linkedin&style=social">
-  </a>
-  <a class="header-badge" target="_blank" href="https://twitter.com/Asabeneh">
-  <img alt="Twitter Follow" src="https://img.shields.io/twitter/follow/asabeneh?style=social">
-  </a>
+# Day 12: Modules
 
-<sub>Author:
-<a href="https://www.linkedin.com/in/asabeneh/" target="_blank">Asabeneh Yetayeh</a><br>
-<small> Second Edition: July, 2021</small>
-</sub>
-
-
-</div>
+*By [Asabeneh Yetayeh](https://github.com/Asabeneh/30-Days-Of-Python) · Second Edition: July, 2021*
 
 [<< Day 11](../day_11/11_functions.md) | [Day 13>>](../day_13/13_list_comprehension.md)
 
-![30DaysOfPython](../images/30DaysOfPython_banner3@2x.png)
+## Contents
 
-- [📘 Day 12](#-day-12)
-  - [Modules](#modules)
-    - [What is a Module](#what-is-a-module)
-    - [Creating a Module](#creating-a-module)
-    - [Importing a Module](#importing-a-module)
-    - [Import Functions from a Module](#import-functions-from-a-module)
-    - [Import Functions from a Module and Renaming](#import-functions-from-a-module-and-renaming)
-  - [Import Built-in Modules](#import-built-in-modules)
-    - [OS Module](#os-module)
-    - [Sys Module](#sys-module)
-    - [Statistics Module](#statistics-module)
-    - [Math Module](#math-module)
-    - [String Module](#string-module)
-    - [Random Module](#random-module)
-  - [💻 Exercises: Day 12](#-exercises-day-12)
-    - [Exercises: Level 1](#exercises-level-1)
-    - [Exercises: Level 2](#exercises-level-2)
-    - [Exercises: Level 3](#exercises-level-3)
-
-# 📘 Day 12
+- [Modules](#modules)
+  - [What is a Module](#what-is-a-module)
+  - [Creating a Module](#creating-a-module)
+  - [Importing a Module](#importing-a-module)
+  - [Import Functions from a Module](#import-functions-from-a-module)
+  - [Import Functions from a Module and Renaming](#import-functions-from-a-module-and-renaming)
+- [Import Built-in Modules](#import-built-in-modules)
+  - [OS Module](#os-module)
+  - [Sys Module](#sys-module)
+  - [Statistics Module](#statistics-module)
+  - [Math Module](#math-module)
+  - [String Module](#string-module)
+  - [Random Module](#random-module)
+- [💻 Exercises: Day 12](#-exercises-day-12)
+  - [Exercises: Level 1](#exercises-level-1)
+  - [Exercises: Level 2](#exercises-level-2)
+  - [Exercises: Level 3](#exercises-level-3)
 
 ## Modules
 
 ### What is a Module
 
-A module is a file containing a set of codes or a set of functions which can be included to an application. A module could be a file containing a single variable, a function or a big code base.
+A module is a file containing a set of codes or a set of functions which can be included
+to an application. A module could be a file containing a single variable, a function or
+a big code base.
 
 ### Creating a Module
 
-To create a module we write our codes in a python script and we save it as a .py file. Create a file named mymodule.py inside your project folder. Let us write some code in this file.
+To create a module we write our codes in a python script and we save it as a .py file.
+Create a file named mymodule.py inside your project folder. Let us write some code in
+this file.
 
 ```py
 # mymodule.py file
@@ -101,11 +89,17 @@ print(p['firstname'])
 
 ## Import Built-in Modules
 
-Like other programming languages we can also import modules by importing the file/function using the key word _import_. Let's import the common module we will use most of the time. Some of the common built-in modules: _math_, _datetime_, _os_,_sys_, _random_, _statistics_, _collections_, _json_,_re_
+Like other programming languages we can also import modules by importing the
+file/function using the key word _import_. Let's import the common module we will use
+most of the time. Some of the common built-in modules: _math_, _datetime_, _os_,_sys_,
+_random_, _statistics_, _collections_, _json_,_re_
 
 ### OS Module
 
-Using python _os_ module it is possible to automatically perform many operating system tasks. The OS module in Python provides functions for creating, changing current working directory, and removing a directory (folder), fetching its contents, changing and identifying the current directory.
+Using python _os_ module it is possible to automatically perform many operating system
+tasks. The OS module in Python provides functions for creating, changing current working
+directory, and removing a directory (folder), fetching its contents, changing and
+identifying the current directory.
 
 ```py
 # import the module
@@ -122,7 +116,10 @@ os.rmdir()
 
 ### Sys Module
 
-The sys module provides functions and variables used to manipulate different parts of the Python runtime environment. Function sys.argv returns a list of command line arguments passed to a Python script. The item at index 0 in this list is always the name of the script, at index 1 is the argument passed from the command line.
+The sys module provides functions and variables used to manipulate different parts of
+the Python runtime environment. Function sys.argv returns a list of command line
+arguments passed to a Python script. The item at index 0 in this list is always the name
+of the script, at index 1 is the argument passed from the command line.
 
 Example of a script.py file:
 
@@ -159,7 +156,9 @@ sys.version
 
 ### Statistics Module
 
-The statistics module provides functions for mathematical statistics of numeric data. The popular statistical functions which are defined in this module: _mean_, _median_, _mode_, _stdev_ etc.
+The statistics module provides functions for mathematical statistics of numeric data.
+The popular statistical functions which are defined in this module: _mean_, _median_,
+_mode_, _stdev_ etc.
 
 ```py
 from statistics import * # importing all the statistics modules
@@ -184,7 +183,11 @@ print(math.ceil(9.81))   # 10, rounding to the highest
 print(math.log10(100))   # 2, logarithm with 10 as base
 ```
 
-Now, we have imported the *math* module which contains lots of function which can help us to perform mathematical calculations. To check what functions the module has got, we can use _help(math)_, or _dir(math)_. This will display the available functions in the module. If we want to import only a specific function from the module we import it as follows:
+Now, we have imported the *math* module which contains lots of function which can help
+us to perform mathematical calculations. To check what functions the module has got, we
+can use _help(math)_, or _dir(math)_. This will display the available functions in the
+module. If we want to import only a specific function from the module we import it as
+follows:
 
 ```py
 from math import pi
@@ -226,7 +229,8 @@ print(PI) # 3.141592653589793
 
 ### String Module
 
-A string module is a useful module for many purposes. The example below shows some use of the string module.
+A string module is a useful module for many purposes. The example below shows some use
+of the string module.
 
 ```py
 import string
@@ -237,7 +241,10 @@ print(string.punctuation)   # !"#$%&'()*+,-./:;<=>?@[\]^_`{|}~
 
 ### Random Module
 
-By now you are familiar with importing modules. Let us do one more import to get very familiar with it. Let us import _random_ module which gives us a random number between 0 and 0.9999.... The _random_ module has lots of functions but in this section we will only use _random_ and _randint_.
+By now you are familiar with importing modules. Let us do one more import to get very
+familiar with it. Let us import _random_ module which gives us a random number between 0
+and 0.9999.... The _random_ module has lots of functions but in this section we will
+only use _random_ and _randint_.
 
 ```py
 from random import random, randint
@@ -245,19 +252,26 @@ print(random())   # it doesn't take any arguments; it returns a value between 0 
 print(randint(5, 20)) # it returns a random integer number between [5, 20] inclusive
 ```
 
-🌕 You are going far. Keep going! You have just completed day 12 challenges and you are 12 steps a head in to your way to greatness. Now do some exercises for your brain and muscles.
+🌕 You are going far. Keep going! You have just completed day 12 challenges and you are
+12 steps a head in to your way to greatness. Now do some exercises for your brain and
+muscles.
 
 ## 💻 Exercises: Day 12
 
 ### Exercises: Level 1
 
-1. Write a function which generates a six digit/character random_user_id. 
+1. Write a function which generates a six digit/character random_user_id.
+
    ```py
      print(random_user_id()) 
      '1ee33d'
    ```
-2. Modify the previous task. Declare a function named user_id_gen_by_user. It doesn’t take any parameters but it takes two inputs using input(). One of the inputs is the number of characters and the second input is the number of IDs which are supposed to be generated.
-   
+
+2. Modify the previous task. Declare a function named user_id_gen_by_user. It doesn’t
+   take any parameters but it takes two inputs using input(). One of the inputs is the
+   number of characters and the second input is the number of IDs which are supposed to
+   be generated.
+
 ```py
 print(user_id_gen_by_user()) # user input: 5 5
 #output:
@@ -275,8 +289,9 @@ print(user_id_gen_by_user()) # 16 5
 #dIV0SSUTgAdKwStr
 ```
 
-3. Write a function named rgb_color_gen. It will generate rgb colors (3 values ranging from 0 to 255 each).
-   
+3. Write a function named rgb_color_gen. It will generate rgb colors (3 values ranging
+   from 0 to 255 each).
+
 ```py
 print(rgb_color_gen())
 # rgb(125,244,255) - the output should be in this form
@@ -284,9 +299,13 @@ print(rgb_color_gen())
 
 ### Exercises: Level 2
 
-1. Write a function list_of_hexa_colors which returns any number of hexadecimal colors in an array (six hexadecimal numbers written after #. Hexadecimal numeral system is made out of 16 symbols, 0-9 and first 6 letters of the alphabet, a-f. Check the task 6 for output examples).
-1. Write a function list_of_rgb_colors which returns any number of RGB colors in an array.
-1. Write a function generate_colors which can generate any number of hexa or rgb colors.
+1. Write a function list_of_hexa_colors which returns any number of hexadecimal colors
+   in an array (six hexadecimal numbers written after #. Hexadecimal numeral system is
+   made out of 16 symbols, 0-9 and first 6 letters of the alphabet, a-f. Check the task
+   6 for output examples).
+2. Write a function list_of_rgb_colors which returns any number of RGB colors in an
+   array.
+3. Write a function generate_colors which can generate any number of hexa or rgb colors.
 
 ```py
    generate_colors('hexa', 3) # ['#a3e12f','#03ed55','#eb3d2b'] 
@@ -297,8 +316,10 @@ print(rgb_color_gen())
 
 ### Exercises: Level 3
 
-1. Call your function shuffle_list, it takes a list as a parameter and it returns a shuffled list
-1. Write a function which returns an array of seven random numbers in a range of 0-9. All the numbers must be unique.
+1. Call your function shuffle_list, it takes a list as a parameter and it returns a
+   shuffled list
+2. Write a function which returns an array of seven random numbers in a range of 0-9.
+   All the numbers must be unique.
 
 🎉 CONGRATULATIONS ! 🎉
 

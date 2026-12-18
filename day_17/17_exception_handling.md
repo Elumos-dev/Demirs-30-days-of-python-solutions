@@ -1,43 +1,37 @@
-<div align="center">
-  <h1> 30 Days Of Python: Day 17 - Exception Handling </h1>
-  <a class="header-badge" target="_blank" href="https://www.linkedin.com/in/asabeneh/">
-  <img src="https://img.shields.io/badge/style--5eba00.svg?label=LinkedIn&logo=linkedin&style=social">
-  </a>
-  <a class="header-badge" target="_blank" href="https://twitter.com/Asabeneh">
-  <img alt="Twitter Follow" src="https://img.shields.io/twitter/follow/asabeneh?style=social">
-  </a>
+# Day 17: Exception Handling
 
-  <sub>Author:
-  <a href="https://www.linkedin.com/in/asabeneh/" target="_blank">Asabeneh Yetayeh</a><br>
-  <small> Second Edition: July, 2021</small>
-  </sub>
-</div>
+*By [Asabeneh Yetayeh](https://github.com/Asabeneh/30-Days-Of-Python) · Second Edition: July, 2021*
 
 [<< Day 16](../day_16/16_python_datetime.md) | [Day 18 >>](../day_18/18_regular_expressions.md)
 
-![30DaysOfPython](../images/30DaysOfPython_banner3@2x.png)
+## Contents
 
-- [📘 Day 17](#-day-17)
-  - [Exception Handling](#exception-handling)
-  - [Packing and Unpacking Arguments in Python](#packing-and-unpacking-arguments-in-python)
-    - [Unpacking](#unpacking)
-      - [Unpacking Lists](#unpacking-lists)
-      - [Unpacking Dictionaries](#unpacking-dictionaries)
-    - [Packing](#packing)
-    - [Packing Lists](#packing-lists)
-      - [Packing Dictionaries](#packing-dictionaries)
-  - [Spreading in Python](#spreading-in-python)
-  - [Enumerate](#enumerate)
-  - [Zip](#zip)
-  - [Exercises: Day 17](#exercises-day-17)
-
-# 📘 Day 17
+- [Exception Handling](#exception-handling)
+- [Packing and Unpacking Arguments in Python](#packing-and-unpacking-arguments-in-python)
+  - [Unpacking](#unpacking)
+    - [Unpacking Lists](#unpacking-lists)
+    - [Unpacking Dictionaries](#unpacking-dictionaries)
+  - [Packing](#packing)
+  - [Packing Lists](#packing-lists)
+    - [Packing Dictionaries](#packing-dictionaries)
+- [Spreading in Python](#spreading-in-python)
+- [Enumerate](#enumerate)
+- [Zip](#zip)
+- [Exercises: Day 17](#exercises-day-17)
 
 ## Exception Handling
 
-Python uses _try_ and _except_ to handle errors gracefully. A graceful exit (or graceful handling) of errors is a simple programming idiom - a program detects a serious error condition and "exits gracefully", in a controlled manner as a result. Often the program prints a descriptive error message to a terminal or log as part of the graceful exit, this makes our application more robust. The cause of an exception is often external to the program itself. An example of exceptions could be an incorrect input, wrong file name, unable to find a file, a malfunctioning IO device. Graceful handling of errors prevents our applications from crashing.
+Python uses _try_ and _except_ to handle errors gracefully. A graceful exit (or graceful
+handling) of errors is a simple programming idiom - a program detects a serious error
+condition and "exits gracefully", in a controlled manner as a result. Often the program
+prints a descriptive error message to a terminal or log as part of the graceful exit,
+this makes our application more robust. The cause of an exception is often external to
+the program itself. An example of exceptions could be an incorrect input, wrong file
+name, unable to find a file, a malfunctioning IO device. Graceful handling of errors
+prevents our applications from crashing.
 
-We have covered the different Python _error_ types in the previous section. If we use _try_ and _except_ in our program, then it will not raise errors in those blocks.
+We have covered the different Python _error_ types in the previous section. If we use
+_try_ and _except_ in our program, then it will not raise errors in those blocks.
 
 ![Try and Except](../images/try_except.png)
 
@@ -57,7 +51,9 @@ except:
     print('Something went wrong')
 ```
 
-In the example above the second operand is a string. We could change it to float or int to add it with the number to make it work. But without any changes, the second block, _except_, will be executed.
+In the example above the second operand is a string. We could change it to float or int
+to add it with the number to make it work. But without any changes, the second block,
+_except_, will be executed.
 
 **Example:**
 
@@ -75,9 +71,11 @@ except:
 Something went wrong
 ```
 
-In the above example, the exception block will run and we do not know exactly the problem. To analyze the problem, we can use the different error types with except.
+In the above example, the exception block will run and we do not know exactly the
+problem. To analyze the problem, we can use the different error types with except.
 
-In the following example, it will handle the error and will also tell us the kind of error raised.
+In the following example, it will handle the error and will also tell us the kind of
+error raised.
 
 ```py
 try:
@@ -148,7 +146,8 @@ We use two operators:
 - \* for tuples
 - \*\* for dictionaries
 
-Let us take as an example below. It takes only arguments but we have list. We can unpack the list and changes to argument.
+Let us take as an example below. It takes only arguments but we have list. We can unpack
+the list and changes to argument.
 
 ### Unpacking
 
@@ -162,7 +161,8 @@ lst = [1, 2, 3, 4, 5]
 print(sum_of_five_nums(lst)) # TypeError: sum_of_five_nums() missing 4 required positional arguments: 'b', 'c', 'd', and 'e'
 ```
 
-When we run the this code, it raises an error, because this function takes numbers (not a list) as arguments. Let us unpack/destructure the list.
+When we run the this code, it raises an error, because this function takes numbers (not
+a list) as arguments. Let us unpack/destructure the list.
 
 ```py
 def sum_of_five_nums(a, b, c, d, e):
@@ -172,7 +172,8 @@ lst = [1, 2, 3, 4, 5]
 print(sum_of_five_nums(*lst))  # 15
 ```
 
-We can also use unpacking in the range built-in function that expects a start and an end.
+We can also use unpacking in the range built-in function that expects a start and an
+end.
 
 ```py
 numbers = range(2, 7)  # normal call with separate arguments
@@ -205,7 +206,9 @@ print(unpacking_person_info(**dct)) # Asabeneh lives in Finland, Helsinki. He is
 
 ### Packing
 
-Sometimes we never know how many arguments need to be passed to a python function. We can use the packing method to allow our function to take unlimited number or arbitrary number of arguments.
+Sometimes we never know how many arguments need to be passed to a python function. We
+can use the packing method to allow our function to take unlimited number or arbitrary
+number of arguments.
 
 ### Packing Lists
 
@@ -244,7 +247,8 @@ age = 250
 
 ## Spreading in Python
 
-Like in JavaScript, spreading is possible in Python. Let us check it in an example below:
+Like in JavaScript, spreading is possible in Python. Let us check it in an example
+below:
 
 ```py
 lst_one = [1, 2, 3]
@@ -259,7 +263,8 @@ print(nordic_countries)  # ['Finland', 'Sweden', 'Norway', 'Denmark', 'Iceland']
 
 ## Enumerate
 
-If we are interested in an index of a list, we use _enumerate_ built-in function to get the index of each item in the list.
+If we are interested in an index of a list, we use _enumerate_ built-in function to get
+the index of each item in the list.
 
 ```py
 for index, item in enumerate([20, 30, 40]):
@@ -279,7 +284,8 @@ The country Finland has been found at index 0.
 
 ## Zip
 
-Sometimes we would like to combine lists when looping through them. See the example below:
+Sometimes we would like to combine lists when looping through them. See the example
+below:
 
 ```py
 fruits = ['banana', 'orange', 'mango', 'lemon', 'lime']                    
@@ -295,12 +301,14 @@ print(fruits_and_veges)
 [{'fruit': 'banana', 'veg': 'Tomato'}, {'fruit': 'orange', 'veg': 'Potato'}, {'fruit': 'mango', 'veg': 'Cabbage'}, {'fruit': 'lemon', 'veg': 'Onion'}, {'fruit': 'lime', 'veg': 'Carrot'}]
 ```
 
-🌕 You are determined. You are 17 steps a head to your way to greatness. Now do some exercises for your brain and muscles.
+🌕 You are determined. You are 17 steps a head to your way to greatness. Now do some
+exercises for your brain and muscles.
 
 ## Exercises: Day 17
 
-1. names = ['Finland', 'Sweden', 'Norway','Denmark','Iceland', 'Estonia','Russia']. Unpack the first five countries and store them in a variable nordic_countries, store Estonia and Russia in es, and ru respectively.
-
+1. names = ['Finland', 'Sweden', 'Norway','Denmark','Iceland', 'Estonia','Russia'].
+   Unpack the first five countries and store them in a variable nordic_countries, store
+   Estonia and Russia in es, and ru respectively.
 
 🎉 CONGRATULATIONS ! 🎉
 

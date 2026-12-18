@@ -1,42 +1,31 @@
-<div align="center">
-  <h1> 30 Days Of Python: Day 6 - Tuples</h1>
-  <a class="header-badge" target="_blank" href="https://www.linkedin.com/in/asabeneh/">
-  <img src="https://img.shields.io/badge/style--5eba00.svg?label=LinkedIn&logo=linkedin&style=social">
-  </a>
-  <a class="header-badge" target="_blank" href="https://twitter.com/Asabeneh">
-  <img alt="Twitter Follow" src="https://img.shields.io/twitter/follow/asabeneh?style=social">
-  </a>
+# Day 6: Tuples
 
-<sub>Author:
-<a href="https://www.linkedin.com/in/asabeneh/" target="_blank">Asabeneh Yetayeh</a><br>
-<small> Second Edition: July, 2021</small>
-</sub>
-
-</div>
+*By [Asabeneh Yetayeh](https://github.com/Asabeneh/30-Days-Of-Python) · Second Edition: July, 2021*
 
 [<< Day 5](../day_5/05_lists.md) | [Day 7 >>](../day_7/07_sets.md)
 
-![30DaysOfPython](../images/30DaysOfPython_banner3@2x.png)
+## Contents
 
-- [Day 6:](#day-6)
-  - [Tuples](#tuples)
-    - [Creating a Tuple](#creating-a-tuple)
-    - [Tuple length](#tuple-length)
-    - [Accessing Tuple Items](#accessing-tuple-items)
-    - [Slicing tuples](#slicing-tuples)
-    - [Changing Tuples to Lists](#changing-tuples-to-lists)
-    - [Checking an Item in a Tuple](#checking-an-item-in-a-tuple)
-    - [Joining Tuples](#joining-tuples)
-    - [Deleting Tuples](#deleting-tuples)
-  - [💻 Exercises: Day 6](#-exercises-day-6)
-    - [Exercises: Level 1](#exercises-level-1)
-    - [Exercises: Level 2](#exercises-level-2)
-
-# Day 6:
+- [Tuples](#tuples)
+  - [Creating a Tuple](#creating-a-tuple)
+  - [Tuple length](#tuple-length)
+  - [Accessing Tuple Items](#accessing-tuple-items)
+  - [Slicing tuples](#slicing-tuples)
+  - [Changing Tuples to Lists](#changing-tuples-to-lists)
+  - [Checking an Item in a Tuple](#checking-an-item-in-a-tuple)
+  - [Joining Tuples](#joining-tuples)
+  - [Deleting Tuples](#deleting-tuples)
+- [💻 Exercises: Day 6](#-exercises-day-6)
+  - [Exercises: Level 1](#exercises-level-1)
+  - [Exercises: Level 2](#exercises-level-2)
 
 ## Tuples
 
-A tuple is a collection of different data types which is ordered and unchangeable (immutable). Tuples are written with round brackets, (). Once a tuple is created, we cannot change its values. We cannot use add, insert, remove methods in a tuple because it is not modifiable (mutable). Unlike list, tuple has few methods. Methods related to tuples:
+A tuple is a collection of different data types which is ordered and unchangeable
+(immutable). Tuples are written with round brackets, (). Once a tuple is created, we
+cannot change its values. We cannot use add, insert, remove methods in a tuple because
+it is not modifiable (mutable). Unlike list, tuple has few methods. Methods related to
+tuples:
 
 - tuple(): to create an empty tuple
 - count(): to count the number of a specified item in a tuple
@@ -46,7 +35,7 @@ A tuple is a collection of different data types which is ordered and unchangeabl
 ### Creating a Tuple
 
 - Empty tuple: Creating an empty tuple
-  
+
   ```py
   # syntax
   empty_tuple = ()
@@ -55,7 +44,7 @@ A tuple is a collection of different data types which is ordered and unchangeabl
   ```
 
 - Tuple with initial values
-  
+
   ```py
   # syntax
   tpl = ('item1', 'item2','item3')
@@ -78,7 +67,8 @@ len(tpl)
 ### Accessing Tuple Items
 
 - Positive Indexing
-  Similar to the list data type we use positive or negative indexing to access tuple items.
+  Similar to the list data type we use positive or negative indexing to access tuple
+  items.
   ![Accessing tuple items](../images/tuples_index.png)
 
   ```py
@@ -97,7 +87,8 @@ len(tpl)
   ```
 
 - Negative indexing
-  Negative indexing means beginning from the end, -1 refers to the last item, -2 refers to the second last and the negative of the list/tuple length refers to the first item.
+  Negative indexing means beginning from the end, -1 refers to the last item, -2 refers
+  to the second last and the negative of the list/tuple length refers to the first item.
   ![Tuple Negative indexing](../images/tuple_negative_indexing.png)
 
   ```py
@@ -116,7 +107,8 @@ len(tpl)
 
 ### Slicing tuples
 
-We can slice out a sub-tuple by specifying a range of indexes where to start and where to end in the tuple, the return value will be a new tuple with the specified items.
+We can slice out a sub-tuple by specifying a range of indexes where to start and where
+to end in the tuple, the return value will be a new tuple with the specified items.
 
 - Range of Positive Indexes
 
@@ -154,7 +146,8 @@ We can slice out a sub-tuple by specifying a range of indexes where to start and
 
 ### Changing Tuples to Lists
 
-We can change tuples to lists and lists to tuples. Tuple is immutable if we want to modify a tuple we should change it to a list.
+We can change tuples to lists and lists to tuples. Tuple is immutable if we want to
+modify a tuple we should change it to a list.
 
 ```py
 # Syntax
@@ -207,7 +200,8 @@ fruits_and_vegetables = fruits + vegetables
 
 ### Deleting Tuples
 
-It is not possible to remove a single item in a tuple but it is possible to delete the tuple itself using _del_.
+It is not possible to remove a single item in a tuple but it is possible to delete the
+tuple itself using _del_.
 
 ```py
 # syntax
@@ -221,27 +215,33 @@ fruits = ('banana', 'orange', 'mango', 'lemon')
 del fruits
 ```
 
-🌕 You are so brave, you made it to this far. You have just completed day 6 challenges and you are 6 steps a head in to your way to greatness. Now do some exercises for your brain and for your muscle.
+🌕 You are so brave, you made it to this far. You have just completed day 6 challenges
+and you are 6 steps a head in to your way to greatness. Now do some exercises for your
+brain and for your muscle.
 
 ## 💻 Exercises: Day 6
 
 ### Exercises: Level 1
 
 1. Create an empty tuple
-2. Create a tuple containing names of your sisters and your brothers (imaginary siblings are fine)
+2. Create a tuple containing names of your sisters and your brothers (imaginary siblings
+   are fine)
 3. Join brothers and sisters tuples and assign it to siblings
 4. How many siblings do you have?
-5. Modify the siblings tuple and add the name of your father and mother and assign it to family_members
+5. Modify the siblings tuple and add the name of your father and mother and assign it to
+   family_members
 
 ### Exercises: Level 2
 
 1. Unpack siblings and parents from family_members
-1. Create fruits, vegetables and animal products tuples. Join the three tuples and assign it to a variable called food_stuff_tp.
-1. Change the about food_stuff_tp  tuple to a food_stuff_lt list
-1. Slice out the middle item or items from the food_stuff_tp tuple or food_stuff_lt list.
-1. Slice out the first three items and the last three items from food_stuff_lt list
-1. Delete the food_stuff_tp tuple completely
-1. Check if an item exists in  tuple:
+2. Create fruits, vegetables and animal products tuples. Join the three tuples and
+   assign it to a variable called food_stuff_tp.
+3. Change the about food_stuff_tp  tuple to a food_stuff_lt list
+4. Slice out the middle item or items from the food_stuff_tp tuple or food_stuff_lt
+   list.
+5. Slice out the first three items and the last three items from food_stuff_lt list
+6. Delete the food_stuff_tp tuple completely
+7. Check if an item exists in  tuple:
 
 - Check if 'Estonia' is a nordic country
 - Check if 'Iceland' is a nordic country
@@ -249,6 +249,5 @@ del fruits
   ```py
   nordic_countries = ('Denmark', 'Finland','Iceland', 'Norway', 'Sweden')
   ```
-
 
 [<< Day 5](../day_5/05_lists.md) | [Day 7 >>](../day_7/07_sets.md)

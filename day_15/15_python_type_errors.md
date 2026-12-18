@@ -1,43 +1,36 @@
-<div align="center">
-  <h1> 30 Days Of Python: Day 15 - Python Type Errors </h1>
-  <a class="header-badge" target="_blank" href="https://www.linkedin.com/in/asabeneh/">
-  <img src="https://img.shields.io/badge/style--5eba00.svg?label=LinkedIn&logo=linkedin&style=social">
-  </a>
-  <a class="header-badge" target="_blank" href="https://twitter.com/Asabeneh">
-  <img alt="Twitter Follow" src="https://img.shields.io/twitter/follow/asabeneh?style=social">
-  </a>
+# Day 15: Python Type Errors
 
-  <sub>Author:
-  <a href="https://www.linkedin.com/in/asabeneh/" target="_blank">Asabeneh Yetayeh</a><br>
-  <small> Second Edition: July, 2021</small>
-  </sub>
-
-</div>
+*By [Asabeneh Yetayeh](https://github.com/Asabeneh/30-Days-Of-Python) · Second Edition: July, 2021*
 
 [<< Day 14](../day_14/14_higher_order_functions.md) | [Day 16 >>](../day_16/16_python_datetime.md)
 
-![30DaysOfPython](../images/30DaysOfPython_banner3@2x.png)
-- [📘 Day 15](#-day-15)
-  - [Python Error Types](#python-error-types)
-    - [SyntaxError](#syntaxerror)
-    - [NameError](#nameerror)
-    - [IndexError](#indexerror)
-    - [ModuleNotFoundError](#modulenotfounderror)
-    - [AttributeError](#attributeerror)
-    - [KeyError](#keyerror)
-    - [TypeError](#typeerror)
-    - [ImportError](#importerror)
-    - [ValueError](#valueerror)
-    - [ZeroDivisionError](#zerodivisionerror)
-  - [💻 Exercises: Day 15](#-exercises-day-15)
+## Contents
 
-# 📘 Day 15
+- [Python Error Types](#python-error-types)
+  - [SyntaxError](#syntaxerror)
+  - [NameError](#nameerror)
+  - [IndexError](#indexerror)
+  - [ModuleNotFoundError](#modulenotfounderror)
+  - [AttributeError](#attributeerror)
+  - [KeyError](#keyerror)
+  - [TypeError](#typeerror)
+  - [ImportError](#importerror)
+  - [ValueError](#valueerror)
+  - [ZeroDivisionError](#zerodivisionerror)
+- [💻 Exercises: Day 15](#-exercises-day-15)
 
 ## Python Error Types
 
-When we write code it is common that we make a typo or some other common error. If our code fails to run, the Python interpreter will display a message, containing feedback with information on where the problem occurs and the type of an error. It will also sometimes gives us suggestions on a possible fix. Understanding different types of errors in programming languages will help us to debug our code quickly and also it makes us better at what we do.
+When we write code it is common that we make a typo or some other common error. If our
+code fails to run, the Python interpreter will display a message, containing feedback
+with information on where the problem occurs and the type of an error. It will also
+sometimes gives us suggestions on a possible fix. Understanding different types of
+errors in programming languages will help us to debug our code quickly and also it makes
+us better at what we do.
 
-Let us see the most common error types one by one. First let us open our Python interactive shell. Go to your you computer terminal and write 'python'. The python interactive shell will be opened.
+Let us see the most common error types one by one. First let us open our Python
+interactive shell. Go to your you computer terminal and write 'python'. The python
+interactive shell will be opened.
 
 ### SyntaxError
 
@@ -56,7 +49,8 @@ SyntaxError: Missing parentheses in call to 'print'. Did you mean print('hello w
 >>>
 ```
 
-As you can see we made a syntax error because we forgot to enclose the string with parenthesis and Python already suggests the solution. Let us fix it.
+As you can see we made a syntax error because we forgot to enclose the string with
+parenthesis and Python already suggests the solution. Let us fix it.
 
 ```py
 asabeneh@Asabeneh:~$ python
@@ -73,7 +67,8 @@ hello world
 >>>
 ```
 
-The error was a _SyntaxError_. After the fix our code was executed without a hitch. Let see more error types.
+The error was a _SyntaxError_. After the fix our code was executed without a hitch. Let
+see more error types.
 
 ### NameError
 
@@ -91,7 +86,9 @@ NameError: name 'age' is not defined
 >>>
 ```
 
-As you can see from the message above, name age is not defined. Yes, it is true that we did not define an age variable but we were trying to print it out as if we had had declared it. Now, lets fix this by declaring it and assigning with a value.
+As you can see from the message above, name age is not defined. Yes, it is true that we
+did not define an age variable but we were trying to print it out as if we had had
+declared it. Now, lets fix this by declaring it and assigning with a value.
 
 ```py
 asabeneh@Asabeneh:~$ python
@@ -108,7 +105,8 @@ NameError: name 'age' is not defined
 >>>
 ```
 
-The type of error was a _NameError_. We debugged the error by defining the variable name.
+The type of error was a _NameError_. We debugged the error by defining the variable
+name.
 
 ### IndexError
 
@@ -127,7 +125,8 @@ IndexError: list index out of range
 >>>
 ```
 
-In the example above, Python raised an _IndexError_, because the list has only indexes from 0 to 4 , so it was out of range.
+In the example above, Python raised an _IndexError_, because the list has only indexes
+from 0 to 4 , so it was out of range.
 
 ### ModuleNotFoundError
 
@@ -145,7 +144,8 @@ ModuleNotFoundError: No module named 'maths'
 >>>
 ```
 
-In the example above, I added an extra s to math deliberately and _ModuleNotFoundError_ was raised. Lets fix it by removing the extra s from math.
+In the example above, I added an extra s to math deliberately and _ModuleNotFoundError_
+was raised. Lets fix it by removing the extra s from math.
 
 ```py
 asabeneh@Asabeneh:~$ python
@@ -183,7 +183,9 @@ AttributeError: module 'math' has no attribute 'PI'
 >>>
 ```
 
-As you can see, I made a mistake again! Instead of pi, I tried to call a PI constant from maths module. It raised an attribute error, it means, that the attribute does not exist in the module. Lets fix it by changing from PI to pi.
+As you can see, I made a mistake again! Instead of pi, I tried to call a PI constant
+from maths module. It raised an attribute error, it means, that the attribute does not
+exist in the module. Lets fix it by changing from PI to pi.
 
 ```py
 asabeneh@Asabeneh:~$ python
@@ -225,7 +227,8 @@ KeyError: 'county'
 >>>
 ```
 
-As you can see, there was a typo in the key used to get the dictionary value. so, this is a key error and the fix is quite straight forward. Let's do this!
+As you can see, there was a typo in the key used to get the dictionary value. so, this
+is a key error and the fix is quite straight forward. Let's do this!
 
 ```py
 asabeneh@Asabeneh:~$ python
@@ -262,7 +265,10 @@ TypeError: unsupported operand type(s) for +: 'int' and 'str'
 >>>
 ```
 
-In the example above, a TypeError is raised because we cannot add a number to a string. First solution would be to convert the string to int or float. Another solution would be converting the number to a string (the result then would be '43'). Let us follow the first fix.
+In the example above, a TypeError is raised because we cannot add a number to a string.
+First solution would be to convert the string to int or float. Another solution would be
+converting the number to a string (the result then would be '43'). Let us follow the
+first fix.
 
 ```py
 asabeneh@Asabeneh:~$ python
@@ -298,7 +304,8 @@ ImportError: cannot import name 'power' from 'math'
 >>>
 ```
 
-There is no function called power in the math module, it goes with a different name: _pow_. Let's correct it:
+There is no function called power in the math module, it goes with a different name:
+_pow_. Let's correct it:
 
 ```py
 asabeneh@Asabeneh:~$ python
@@ -329,7 +336,8 @@ ValueError: invalid literal for int() with base 10: '12a'
 >>>
 ```
 
-In this case we cannot change the given string to a number, because of the 'a' letter in it.
+In this case we cannot change the given string to a number, because of the 'a' letter in
+it.
 
 ### ZeroDivisionError
 
@@ -347,10 +355,13 @@ ZeroDivisionError: division by zero
 
 We cannot divide a number by zero.
 
-We have covered some of the python error types, if you want to check more about it check the python documentation about python error types.
-If you are good at reading the error types, then you will be able to fix your bugs fast and you will also become a better programmer.
+We have covered some of the python error types, if you want to check more about it check
+the python documentation about python error types.
+If you are good at reading the error types, then you will be able to fix your bugs fast
+and you will also become a better programmer.
 
-🌕 You are excelling. You made it to half way to your way to greatness. Now do some exercises for your brain and for your muscle.
+🌕 You are excelling. You made it to half way to your way to greatness. Now do some
+exercises for your brain and for your muscle.
 
 ## 💻 Exercises: Day 15
 

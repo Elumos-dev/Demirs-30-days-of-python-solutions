@@ -1,52 +1,42 @@
-<div align="center">
-  <h1> 30 Days Of Python: Day 26 - Python for web </h1>
-  <a class="header-badge" target="_blank" href="https://www.linkedin.com/in/asabeneh/">
-  <img src="https://img.shields.io/badge/style--5eba00.svg?label=LinkedIn&logo=linkedin&style=social">
-  </a>
-  <a class="header-badge" target="_blank" href="https://twitter.com/Asabeneh">
-  <img alt="Twitter Follow" src="https://img.shields.io/twitter/follow/asabeneh?style=social">
-  </a>
+# Day 26: Python for web
 
-  <sub>Author:
-  <a href="https://www.linkedin.com/in/asabeneh/" target="_blank">Asabeneh Yetayeh</a><br>
-  <small>Second Edition: July, 2021</small>
-  </sub>
-</div>
-</div>
+*By [Asabeneh Yetayeh](https://github.com/Asabeneh/30-Days-Of-Python) · Second Edition: July, 2021*
 
 [<< Day 25 ](../day_25/25_pandas.md) | [Day 27 >>](../day_27/27_python_with_mongodb.md)
 
-![30DaysOfPython](../images/30DaysOfPython_banner3@2x.png)
+## Contents
 
-- [📘 Day 26](#-day-26)
-  - [Python for Web](#python-for-web)
-    - [Flask](#flask)
-      - [Folder structure](#folder-structure)
-    - [Setting up your project directory](#setting-up-your-project-directory)
-    - [Creating routes](#creating-routes)
-    - [Creating templates](#creating-templates)
-    - [Python Script](#python-script)
-    - [Navigation](#navigation)
-    - [Creating a layout](#creating-a-layout)
-      - [Serving Static File](#serving-static-file)
-    - [Deployment](#deployment)
-      - [Creating Heroku account](#creating-heroku-account)
-      - [Login to Heroku](#login-to-heroku)
-      - [Create requirements and Procfile](#create-requirements-and-procfile)
-      - [Pushing project to heroku](#pushing-project-to-heroku)
-  - [Exercises: Day 26](#exercises-day-26)
-
-# 📘 Day 26
+- [Python for Web](#python-for-web)
+  - [Flask](#flask)
+    - [Folder structure](#folder-structure)
+  - [Setting up your project directory](#setting-up-your-project-directory)
+  - [Creating routes](#creating-routes)
+  - [Creating templates](#creating-templates)
+  - [Python Script](#python-script)
+  - [Navigation](#navigation)
+  - [Creating a layout](#creating-a-layout)
+    - [Serving Static File](#serving-static-file)
+  - [Deployment](#deployment)
+    - [Creating Heroku account](#creating-heroku-account)
+    - [Login to Heroku](#login-to-heroku)
+    - [Create requirements and Procfile](#create-requirements-and-procfile)
+    - [Pushing project to heroku](#pushing-project-to-heroku)
+- [Exercises: Day 26](#exercises-day-26)
 
 ## Python for Web
 
-Python is a general purpose programming language and it can be used for many places. In this section, we will see how we use Python for the web. There are many Python web frame works. Django and Flask are the most popular ones. Today, we will see how to use Flask for web development.
+Python is a general purpose programming language and it can be used for many places. In
+this section, we will see how we use Python for the web. There are many Python web frame
+works. Django and Flask are the most popular ones. Today, we will see how to use Flask
+for web development.
 
 ### Flask
 
-Flask is a web development framework written in Python. Flask uses Jinja2 template engine. Flask can be also used with other modern front libraries such as React.
+Flask is a web development framework written in Python. Flask uses Jinja2 template
+engine. Flask can be also used with other modern front libraries such as React.
 
-If you did not install the virtualenv package yet install it first. Virtual environment will allows to isolate project dependencies from the local machine dependencies.
+If you did not install the virtualenv package yet install it first. Virtual environment
+will allows to isolate project dependencies from the local machine dependencies.
 
 #### Folder structure
 
@@ -99,9 +89,15 @@ Werkzeug==0.16.0
 (env) asabeneh@Asabeneh:~/Desktop/python_for_web$
 ```
 
-We created a project director named python_for_web. Inside the project we created a virtual environment *venv* which could be any name but I prefer to call it _venv_. Then we activated the virtual environment. We used pip freeze to check the installed packages in the project directory. The result of pip freeze was empty because a package was not installed yet.
+We created a project director named python_for_web. Inside the project we created a
+virtual environment *venv* which could be any name but I prefer to call it _venv_. Then
+we activated the virtual environment. We used pip freeze to check the installed packages
+in the project directory. The result of pip freeze was empty because a package was not
+installed yet.
 
-Now, let's create app.py file in the project directory and write the following code. The app.py file will be the main file in the project. The following code has flask module, os module.
+Now, let's create app.py file in the project directory and write the following code. The
+app.py file will be the main file in the project. The following code has flask module,
+os module.
 
 ### Creating routes
 
@@ -125,7 +121,8 @@ if __name__ == '__main__':
     app.run(debug=True, host='0.0.0.0', port=port)
 ```
 
-To run the flask application, write python app.py in the main flask application directory.
+To run the flask application, write python app.py in the main flask application
+directory.
 
 After you run _python app.py_ check local host 5000.
 
@@ -154,7 +151,11 @@ if __name__ == '__main__':
     app.run(debug=True, host='0.0.0.0', port=port)
 ```
 
-Now, we added the about route in the above code. How about if we want to render an HTML file instead of string? It is possible to render HTML file using the function *render_template*. Let us create a folder called templates and create home.html and about.html in the project directory. Let us also import the *render_template* function from flask.
+Now, we added the about route in the above code. How about if we want to render an HTML
+file instead of string? It is possible to render HTML file using the function
+*render_template*. Let us create a folder called templates and create home.html and
+about.html in the project directory. Let us also import the *render_template* function
+from flask.
 
 ### Creating templates
 
@@ -220,7 +221,8 @@ if __name__ == '__main__':
     app.run(debug=True, host='0.0.0.0', port=port)
 ```
 
-As you can see to go to different pages or to navigate we need a navigation. Let's add a link to each page or let's create a layout which we use to every page.
+As you can see to go to different pages or to navigate we need a navigation. Let's add a
+link to each page or let's create a layout which we use to every page.
 
 ### Navigation
 
@@ -231,7 +233,8 @@ As you can see to go to different pages or to navigate we need a navigation. Let
 </ul>
 ```
 
-Now, we can navigate between the pages using the above link. Let us create additional page which handle form data. You can call it any name, I like to call it post.html.
+Now, we can navigate between the pages using the above link. Let us create additional
+page which handle form data. You can call it any name, I like to call it post.html.
 
 We can inject data to the HTML files using Jinja2 template engine.
 
@@ -318,12 +321,15 @@ about.html
 
 ### Creating a layout
 
-In the template files, there are lots of repeated codes, we can write a layout and we can remove the repetition. Let's create layout.html inside the templates folder.
+In the template files, there are lots of repeated codes, we can write a layout and we
+can remove the repetition. Let's create layout.html inside the templates folder.
 After we create the layout we will import to every file.
 
 #### Serving Static File
 
-Create a static folder in your project directory. Inside the static folder create CSS or styles folder and create a CSS stylesheet. We use the *url_for* module to serve the static file. 
+Create a static folder in your project directory. Inside the static folder create CSS or
+styles folder and create a CSS stylesheet. We use the *url_for* module to serve the
+static file.
 
 layout.html
 
@@ -376,7 +382,9 @@ layout.html
 </html>
 ```
 
-Now, lets remove all the repeated code in the other template files and import the layout.html. The href is using _url_for_ function with the name of the route function to connect each navigation route.
+Now, lets remove all the repeated code in the other template files and import the
+layout.html. The href is using _url_for_ function with the name of the route function to
+connect each navigation route.
 
 home.html
 
@@ -433,9 +441,13 @@ post.html
 {% endblock %}
 ```
 
-Request methods, there are different request methods(GET, POST, PUT, DELETE) are the common request methods which allow us to do CRUD(Create, Read, Update, Delete) operation.
+Request methods, there are different request methods(GET, POST, PUT, DELETE) are the
+common request methods which allow us to do CRUD(Create, Read, Update, Delete)
+operation.
 
-In the post, route we will use GET and POST method alternative depending on the type of request, check how it looks in the code below. The request method is a function to handle request methods and also to access form data.
+In the post, route we will use GET and POST method alternative depending on the type of
+request, check how it looks in the code below. The request method is a function to
+handle request methods and also to access form data.
 app.py
 
 ```py
@@ -481,8 +493,11 @@ if __name__ == '__main__':
     app.run(debug=True, host='0.0.0.0', port=port)
 ```
 
-So far, we have seen how to use template and how to inject data to template, how to a common layout.
-Now, lets handle static file. Create a folder called static in the project director and create a folder called css. Inside css folder create main.css. Your main. css file will be linked to the layout.html.
+So far, we have seen how to use template and how to inject data to template, how to a
+common layout.
+Now, lets handle static file. Create a folder called static in the project director and
+create a folder called css. Inside css folder create main.css. Your main. css file will
+be linked to the layout.html.
 
 You don't have to write the css file, copy and use it. Let's move on to deployment.
 
@@ -490,7 +505,9 @@ You don't have to write the css file, copy and use it. Let's move on to deployme
 
 #### Creating Heroku account
 
-Heroku provides a free deployment service for both front end and fullstack applications. Create an account on [heroku](https://www.heroku.com/) and install the heroku [CLI](https://devcenter.heroku.com/articles/heroku-cli) for you machine.
+Heroku provides a free deployment service for both front end and fullstack applications.
+Create an account on [heroku](https://www.heroku.com/) and install the heroku
+[CLI](https://devcenter.heroku.com/articles/heroku-cli) for you machine.
 After installing heroku write the following command
 
 #### Login to Heroku
@@ -500,7 +517,10 @@ asabeneh@Asabeneh:~$ heroku login
 heroku: Press any key to open up the browser to login or q to exit:
 ```
 
-Let's see the result by clicking any key from the keyboard. When you press any key from you keyboard it will open the heroku login page and click the login page. Then you will local machine will be connected to the remote heroku server. If you are connected to remote server, you will see this.
+Let's see the result by clicking any key from the keyboard. When you press any key from
+you keyboard it will open the heroku login page and click the login page. Then you will
+local machine will be connected to the remote heroku server. If you are connected to
+remote server, you will see this.
 
 ```sh
 asabeneh@Asabeneh:~$ heroku login
@@ -542,7 +562,8 @@ app.py            requirements.txt  templates/
 (env) asabeneh@Asabeneh:~/Desktop/python_for_web$
 ```
 
-The Procfile will have the command which run the application in the web server in our case on Heroku.
+The Procfile will have the command which run the application in the web server in our
+case on Heroku.
 
 ```sh
 web: python app.py
@@ -559,12 +580,14 @@ Now, it is ready to be deployed. Steps to deploy the application on heroku
 5. git push heroku master
 6. heroku open(to launch the deployed application)
 
-After this step you will get an application like [this](http://thirdaysofpython-practice.herokuapp.com/)
+After this step you will get an application like
+[this](http://thirdaysofpython-practice.herokuapp.com/)
 
 ## Exercises: Day 26
 
-1. You will build [this application](https://thirtydaysofpython-v1-final.herokuapp.com/). Only the text analyser part is left
-
+1. You will build [this
+   application](https://thirtydaysofpython-v1-final.herokuapp.com/). Only the text
+   analyser part is left
 
 🎉 CONGRATULATIONS ! 🎉
 
