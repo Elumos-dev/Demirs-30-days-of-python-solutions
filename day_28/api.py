@@ -1,10 +1,5 @@
 # Day 28: 30 Days of python programming
-
-# ---------------- Quick Start ----------------
-#   # GET POST PUT DELETE         # the main API methods
-#   requests.get(url).json()     # read an API
-#   response.status_code        # 200 means OK
-# ---------------- End Quick Start ----------------
+# Guide: read 28_API.md in this folder first (open it and press Cmd+Shift+V)
 
 # ---------------- Exercises ----------------
 

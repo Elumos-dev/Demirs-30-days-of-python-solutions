@@ -1,11 +1,5 @@
 # Day 18: 30 Days of python programming
-
-# ---------------- Quick Start ----------------
-#   import re
-#   re.findall(r'\d+', text)     # all matches (also: match search split sub)
-#   re.sub(r'\s', '-', text)      # replace matches
-#   re.I                          # flag to ignore case
-# ---------------- End Quick Start ----------------
+# Guide: read 18_regular_expressions.md in this folder first (open it and press Cmd+Shift+V)
 
 # ---------------- Exercises: Level 1 ----------------
 

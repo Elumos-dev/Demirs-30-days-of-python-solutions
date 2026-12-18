@@ -1,12 +1,5 @@
 # Day 8: 30 Days of python programming
-
-# ---------------- Quick Start ----------------
-#   d = {'a': 1}          # make a dictionary
-#   d['b'] = 2            # add or change a key
-#   d.keys(), d.values()  # also: items() get() pop() clear()
-#   'a' in d              # check a key
-#   del d['a']            # delete a key
-# ---------------- End Quick Start ----------------
+# Guide: read 08_dictionaries.md in this folder first (open it and press Cmd+Shift+V)
 
 # ---------------- Exercises ----------------
 

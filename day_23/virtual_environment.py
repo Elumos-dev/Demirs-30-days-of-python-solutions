@@ -1,11 +1,5 @@
 # Day 23: 30 Days of python programming
-
-# ---------------- Quick Start ----------------
-#   # python3 -m venv venv         # make a virtual environment
-#   # source venv/bin/activate     # turn it on
-#   # pip freeze                   # list its packages
-#   # deactivate                   # turn it off
-# ---------------- End Quick Start ----------------
+# Guide: read 23_virtual_environment.md in this folder first (open it and press Cmd+Shift+V)
 
 # ---------------- Exercises ----------------
 

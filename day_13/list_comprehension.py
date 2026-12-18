@@ -1,10 +1,5 @@
 # Day 13: 30 Days of python programming
-
-# ---------------- Quick Start ----------------
-#   [x * 2 for x in nums]             # build a list
-#   [x for x in nums if x > 0]        # with a filter
-#   lambda x: x * 2                   # small one-line function
-# ---------------- End Quick Start ----------------
+# Guide: read 13_list_comprehension.md in this folder first (open it and press Cmd+Shift+V)
 
 # ---------------- Exercises ----------------
 

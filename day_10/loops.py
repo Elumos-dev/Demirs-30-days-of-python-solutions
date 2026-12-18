@@ -1,11 +1,5 @@
 # Day 10: 30 Days of python programming
-
-# ---------------- Quick Start ----------------
-#   for x in [1, 2]:      # loop over items
-#   while x < 5:          # loop while true
-#   range(0, 10, 2)       # start, stop, step
-#   break, continue       # leave the loop / skip to the next round
-# ---------------- End Quick Start ----------------
+# Guide: read 10_loops.md in this folder first (open it and press Cmd+Shift+V)
 
 # ---------------- Exercises: Level 1 ----------------
 

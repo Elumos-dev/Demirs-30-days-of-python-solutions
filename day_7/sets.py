@@ -1,18 +1,5 @@
 # Day 7: 30 Days of python programming
-
-# ---------------- Quick Start ----------------
-#   s = {1, 2}            # make a set (no duplicates, no order)
-#   s.add(3)              # set methods: add() update() remove() discard()
-#   {1, 2} | {2, 3}       # union  (& intersection, - difference, ^ symmetric difference)
-#   s.issubset({1, 2, 3}) # also: issuperset() isdisjoint()
-#   set([1, 1, 2])        # list -> set
-# ---------------- End Quick Start ----------------
-
-# Given data for the exercises (from the lesson):
-# it_companies = {'Facebook', 'Google', 'Microsoft', 'Apple', 'IBM', 'Oracle', 'Amazon'}
-# A = {19, 22, 24, 20, 25, 26}
-# B = {19, 22, 20, 25, 26, 24, 28, 27}
-# age = [22, 19, 24, 25, 26, 24, 25, 24]
+# Guide: read 07_sets.md in this folder first (open it and press Cmd+Shift+V)
 
 # ---------------- Exercises: Level 1 ----------------
 
@@ -77,6 +64,4 @@
 
 
 # Day 7 – Exercise Level 3, Q3:
-# "I am a teacher and I love to inspire and teach people." How many unique words have been used
-# in the sentence? Use the split methods and set to get the unique words.
-
+# _I am a teacher and I love to inspire and teach people._ How many unique words have been used in the sentence? Use the split methods and set to get the unique words.

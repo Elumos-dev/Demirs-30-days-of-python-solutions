@@ -1,11 +1,5 @@
 # Day 22: 30 Days of python programming
-
-# ---------------- Quick Start ----------------
-#   # pip install requests beautifulsoup4
-#   requests.get(url)     # download a page
-#   BeautifulSoup(html, 'html.parser')  # read the html
-#   soup.find_all('a')    # find tags
-# ---------------- End Quick Start ----------------
+# Guide: read 22_web_scraping.md in this folder first (open it and press Cmd+Shift+V)
 
 # ---------------- Exercises ----------------
 

@@ -1,11 +1,5 @@
 # Day 26: 30 Days of python programming
-
-# ---------------- Quick Start ----------------
-#   from flask import Flask   # pip install flask
-#   app = Flask(__name__)     # make the app
-#   @app.route('/')           # connect a url to a function
-#   app.run(debug=True)       # start the server
-# ---------------- End Quick Start ----------------
+# Guide: read 26_python_web.md in this folder first (open it and press Cmd+Shift+V)
 
 # ---------------- Exercises ----------------
 

@@ -1,10 +1,5 @@
 # Day 11: 30 Days of python programming
-
-# ---------------- Quick Start ----------------
-#   def add(a, b=1):      # function with a default value
-#       return a + b      # send a value back
-#   def f(*args):         # any number of arguments
-# ---------------- End Quick Start ----------------
+# Guide: read 11_functions.md in this folder first (open it and press Cmd+Shift+V)
 
 # ---------------- Exercises: Level 1 ----------------
 

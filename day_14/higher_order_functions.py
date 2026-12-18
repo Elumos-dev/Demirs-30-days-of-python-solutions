@@ -1,11 +1,5 @@
 # Day 14: 30 Days of python programming
-
-# ---------------- Quick Start ----------------
-#   map(f, nums)          # apply f to each item
-#   filter(f, nums)       # keep items where f is True
-#   from functools import reduce  # combine items into one
-#   def outer(f):         # a function can take a function
-# ---------------- End Quick Start ----------------
+# Guide: read 14_higher_order_functions.md in this folder first (open it and press Cmd+Shift+V)
 
 # ---------------- Exercises: Level 1 ----------------
 

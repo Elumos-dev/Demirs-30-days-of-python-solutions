@@ -1,11 +1,5 @@
 # Day 12: 30 Days of python programming
-
-# ---------------- Quick Start ----------------
-#   import math           # import a module
-#   from random import randint  # import one thing
-#   import math as m      # import with a short name
-#   import string         # other modules: os sys statistics
-# ---------------- End Quick Start ----------------
+# Guide: read 12_modules.md in this folder first (open it and press Cmd+Shift+V)
 
 # ---------------- Exercises: Level 1 ----------------
 

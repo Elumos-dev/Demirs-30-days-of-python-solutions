@@ -1,11 +1,5 @@
 # Day 19: 30 Days of python programming
-
-# ---------------- Quick Start ----------------
-#   with open('f.txt') as f:      # open and close a file
-#   f.read()                      # also: readline() readlines()
-#   open('f.txt', 'w')            # modes: r w a x
-#   import json, csv              # json.load() csv.reader()
-# ---------------- End Quick Start ----------------
+# Guide: read 19_file_handling.md in this folder first (open it and press Cmd+Shift+V)
 
 # ---------------- Exercises: Level 1 ----------------
 

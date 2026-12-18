@@ -1,10 +1,5 @@
 # Day 1: 30 Days of python programming
-
-# ---------------- Quick Start ----------------
-#   print('hello')        # print something
-#   3 + 4                 # math: + - * / % ** //
-#   type(10)              # check a value's type
-# ---------------- End Quick Start ----------------
+# Guide: read 01_introduction.md in this folder first (open it and press Cmd+Shift+V)
 
 # ---------------- Exercises: Level 1 ----------------
 
@@ -16,10 +11,10 @@
 # Open the python interactive shell and do the following operations. The operands are 3 and 4.
 #   - addition(+)
 #   - subtraction(-)
-#   - multiplication(*)
+#   - multiplication(\*)
 #   - modulus(%)
 #   - division(/)
-#   - exponential(**)
+#   - exponential(\*\*)
 #   - floor division operator(//)
 
 
@@ -46,18 +41,14 @@
 # ---------------- Exercises: Level 2 ----------------
 
 # Day 1 – Exercise Level 2, Q1:
-# Create a folder named day_1 inside 30DaysOfPython folder. Inside day_1 folder, create a python file
-# helloworld.py and repeat questions 1, 2, 3 and 4. Remember to use print() when you are working on a
-# python file. Navigate to the directory where you have saved your file, and run it.
-# (file created – write your print() answers under Level 1 above)
+# Create a folder named day_1 inside 30DaysOfPython folder. Inside day_1 folder, create a python file helloworld.py and repeat questions 1, 2, 3 and 4. Remember to use _print()_ when you are working on a python file. Navigate to the directory where you have saved your file, and run it.
+
 
 # ---------------- Exercises: Level 3 ----------------
 
 # Day 1 – Exercise Level 3, Q1:
-# Write an example for different Python data types such as Number(Integer, Float, Complex), String,
-# Boolean, List, Tuple, Set and Dictionary.
+# Write an example for different Python data types such as Number(Integer, Float, Complex), String, Boolean, List, Tuple, Set and Dictionary.
 
 
 # Day 1 – Exercise Level 3, Q2:
-# Find an Euclidean distance between (2, 3) and (10, 8)
-
+# Find an [Euclidean distance](https://en.wikipedia.org/wiki/Euclidean_distance#:~:text=In%20mathematics%2C%20the%20Euclidean%20distance,being%20called%20the%20Pythagorean%20distance.) between (2, 3) and (10, 8)

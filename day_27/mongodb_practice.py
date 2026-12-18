@@ -1,11 +1,5 @@
 # Day 27: 30 Days of python programming
-
-# ---------------- Quick Start ----------------
-#   from pymongo import MongoClient   # pip install pymongo
-#   client = MongoClient(url)         # connect
-#   db.students.insert_one({'name': 'A'})  # add a document
-#   db.students.find()                # also: update_one() delete_one()
-# ---------------- End Quick Start ----------------
+# Guide: read 27_python_with_mongodb.md in this folder first (open it and press Cmd+Shift+V)
 
 # ---------------- Exercises ----------------
 

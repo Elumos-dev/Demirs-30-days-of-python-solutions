@@ -1,12 +1,5 @@
 # Day 21: 30 Days of python programming
-
-# ---------------- Quick Start ----------------
-#   class Dog:            # make a class
-#       def __init__(self, name):  # runs on creation
-#           self.name = name
-#   d = Dog('Rex')        # make an object
-#   class Pup(Dog):       # inherit from a class
-# ---------------- End Quick Start ----------------
+# Guide: read 21_classes_and_objects.md in this folder first (open it and press Cmd+Shift+V)
 
 # ---------------- Exercises: Level 1 ----------------
 

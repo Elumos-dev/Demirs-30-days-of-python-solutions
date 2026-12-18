@@ -1,11 +1,5 @@
 # Day 24: 30 Days of python programming
-
-# ---------------- Quick Start ----------------
-#   import numpy as np    # pip install numpy
-#   np.array([1, 2, 3])   # make an array
-#   arr.mean()            # also: median via np.median() std() min() max()
-#   arr.shape             # size of the array
-# ---------------- End Quick Start ----------------
+# Guide: read 24_statistics.md in this folder first (open it and press Cmd+Shift+V)
 
 # ---------------- Exercises ----------------
 

@@ -1,10 +1,5 @@
 # Day 9: 30 Days of python programming
-
-# ---------------- Quick Start ----------------
-#   if x > 0:             # if / elif / else
-#   x if x > 0 else 0     # one-line if
-#   x > 0 and x < 9       # combine conditions with and / or / not
-# ---------------- End Quick Start ----------------
+# Guide: read 09_conditionals.md in this folder first (open it and press Cmd+Shift+V)
 
 # ---------------- Exercises: Level 1 ----------------
 

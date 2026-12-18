@@ -1,11 +1,5 @@
 # Day 20: 30 Days of python programming
-
-# ---------------- Quick Start ----------------
-#   # pip install requests      # install a package
-#   # pip list                  # see installed packages
-#   # pip freeze                # versions for requirements.txt
-#   import requests             # use it
-# ---------------- End Quick Start ----------------
+# Guide: read 20_python_package_manager.md in this folder first (open it and press Cmd+Shift+V)
 
 # ---------------- Exercises ----------------
 

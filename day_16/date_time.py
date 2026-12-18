@@ -1,11 +1,5 @@
 # Day 16: 30 Days of python programming
-
-# ---------------- Quick Start ----------------
-#   from datetime import datetime, date, timedelta
-#   now = datetime.now()          # .year .month .day .hour .minute
-#   now.strftime('%d/%m/%Y')      # date to string
-#   datetime.strptime(s, '%d/%m/%Y')  # string to date
-# ---------------- End Quick Start ----------------
+# Guide: read 16_python_datetime.md in this folder first (open it and press Cmd+Shift+V)
 
 # ---------------- Exercises ----------------
 

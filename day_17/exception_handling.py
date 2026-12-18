@@ -1,11 +1,5 @@
 # Day 17: 30 Days of python programming
-
-# ---------------- Quick Start ----------------
-#   try:                  # try / except / else / finally
-#   except ValueError:    # catch an error
-#   a, *rest = [1, 2, 3]  # unpacking
-#   enumerate(items)      # also: zip(a, b)
-# ---------------- End Quick Start ----------------
+# Guide: read 17_exception_handling.md in this folder first (open it and press Cmd+Shift+V)
 
 # ---------------- Exercises ----------------
 

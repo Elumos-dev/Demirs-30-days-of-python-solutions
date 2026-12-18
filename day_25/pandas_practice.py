@@ -1,11 +1,5 @@
 # Day 25: 30 Days of python programming
-
-# ---------------- Quick Start ----------------
-#   import pandas as pd   # pip install pandas
-#   pd.read_csv('f.csv')  # load a file
-#   df.head()             # also: info() describe() shape columns
-#   df['col']             # get a column
-# ---------------- End Quick Start ----------------
+# Guide: read 25_pandas.md in this folder first (open it and press Cmd+Shift+V)
 
 # ---------------- Exercises ----------------
 

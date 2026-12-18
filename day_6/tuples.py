@@ -1,11 +1,5 @@
 # Day 6: 30 Days of python programming
-
-# ---------------- Quick Start ----------------
-#   t = (1, 2)            # make a tuple (can't be changed)
-#   t + (3,)              # join tuples
-#   a, b = t              # unpack
-#   list(t)               # tuple -> list
-# ---------------- End Quick Start ----------------
+# Guide: read 06_tuples.md in this folder first (open it and press Cmd+Shift+V)
 
 # ---------------- Exercises: Level 1 ----------------
 
@@ -36,12 +30,11 @@
 
 
 # Day 6 – Exercise Level 2, Q2:
-# Create fruits, vegetables and animal products tuples. Join the three tuples and assign it to
-# a variable called food_stuff_tp.
+# Create fruits, vegetables and animal products tuples. Join the three tuples and assign it to a variable called food_stuff_tp.
 
 
 # Day 6 – Exercise Level 2, Q3:
-# Change the about food_stuff_tp tuple to a food_stuff_lt list
+# Change the about food_stuff_tp  tuple to a food_stuff_lt list
 
 
 # Day 6 – Exercise Level 2, Q4:
@@ -57,8 +50,7 @@
 
 
 # Day 6 – Exercise Level 2, Q7:
-# Check if an item exists in tuple:
+# Check if an item exists in  tuple:
 #   - Check if 'Estonia' is a nordic country
 #   - Check if 'Iceland' is a nordic country
 #   nordic_countries = ('Denmark', 'Finland','Iceland', 'Norway', 'Sweden')
-
